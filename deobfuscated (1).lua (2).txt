@@ -1,0 +1,3930 @@
+-- This file was generated at discord.gg/syncrypt
+
+local Env = getfenv();
+local w = {};
+local v1 = {...};
+local r17 = math.floor;
+local v2 = math.random;
+local v3 = string.char;
+local v4 = {};
+local r20 = {};
+local v5 = 0;
+for j = 1, 256 do
+    v4[j] = j; 
+end;
+local v7 = table.remove(v4, v2(1, #v4));
+local v8 = r20;
+v8[v7] = v3(v7 - 1);
+local v9 = #v4 == 0;
+if v9 then
+    r21 = {};
+    r23 = {};
+    r15 = setmetatable({}, {
+        ["__index"] = r23,
+        ["__metatable"] = nil
+    });
+    t = game;
+    v2 = loadstring(t.HttpGet(t, "https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))();
+    J = game;
+    J = game;
+    v3 = J.GetService(J, "RunService");
+    r24 = workspace.CurrentCamera;
+    r25 = J.GetService(J, "Players").LocalPlayer;
+    J = r25;
+    J.GetMouse(J);
+    J = game;
+    J.GetService(J, "UserInputService");
+    J = game;
+    J.GetService(J, "TweenService");
+    J = game;
+    J.GetService(J, "Debris");
+    local function r26(arg1_2, arg2_2, ...)
+        v1 = arg1_2;
+        Y = arg2_2;
+        v2 = Instance.new("Part");
+        v2.Anchored = true;
+        v2.CanCollide = false;
+        v2.Size = Vector3.new(.1, .1, (v1 - Y).Magnitude);
+        v2.CFrame = CFrame.new((v1 + Y) / 2, Y);
+        v2.Material = Enum.Material.Neon;
+        v2.Transparency = .01;
+        v2.Color = Color3.fromHSV(math.random(), 1, 1);
+        v2.Parent = workspace;
+        d = game;
+        n = d.GetService(d, "Debris");
+        n.AddItem(n, v2, 2.3); 
+    end;
+    v9 = v2.CreateWindow(v2, {
+        ["Title"] = "GODZILLA | (BETA)",
+        ["Icon"] = "zap",
+        ["Author"] = "eiei",
+        ["Folder"] = "GotHubFolder",
+        ["Size"] = UDim2.fromOffset(500, 300),
+        ["Theme"] = "Light",
+        ["Transparent"] = true,
+        ["Resizable"] = true
+    });
+    G = 200;
+    r27 = false;
+    v7 = false;
+    r28 = false;
+    r29 = 1000;
+    C = game;
+    r31 = C.GetService(C, "Players");
+    r32 = 200;
+    gH = Instance.new("ScreenGui");
+    gH.Name = "FOVCircleGui";
+    gH.ResetOnSpawn = false;
+    gH.DisplayOrder = 9999;
+    gH.IgnoreGuiInset = true;
+    E = game;
+    gH.Parent = E.GetService(E, "CoreGui");
+    r33 = Instance.new("Frame");
+    E = r33;
+    E.Name = "FOVCircle";
+    E = r33;
+    E.Size = UDim2.new(0, r32 * 2, 0, r32 * 2);
+    E = r33;
+    E.Position = UDim2.new(0.5, 0, 0.5, 0);
+    E = r33;
+    E.AnchorPoint = Vector2.new(0.5, 0.5);
+    E = r33;
+    E.BackgroundColor3 = Color3.new(1, 1, 1);
+    E = r33;
+    E.BackgroundTransparency = 1;
+    E = r33;
+    E.BorderSizePixel = 0;
+    E = r33;
+    E.Visible = true;
+    E = r33;
+    E.Parent = gH;
+    XH = Instance.new("UICorner");
+    XH.CornerRadius = UDim.new(1, 0);
+    XH.Parent = r33;
+    r34 = Instance.new("UIStroke");
+    QH = r34;
+    QH.Thickness = 0.5;
+    QH = r34;
+    QH.Color = Color3.new(1, 1, 1);
+    QH = r34;
+    QH.Parent = r33;
+    r35 = Drawing.new("Line");
+    LH = r35;
+    LH.Thickness = 0.5;
+    LH = r35;
+    LH.Color = Color3.fromRGB(255, 0, 0);
+    LH = r35;
+    LH.Transparency = 0.5;
+    LH = r35;
+    LH.Visible = false;
+    local function r36(...)
+        d = r25;
+        n = d.FindFirstChild(d, "PlayerGui");
+        v1 = n.FindFirstChild(n, "NetworkStats");
+        if v1 then
+            Y = v1.FindFirstChild(v1, "PingLabel");
+            if Y then
+                d = tonumber;
+                v2 = "Text";
+                v2 = d(v2.match(v2, "%d+"));
+                if v2 then
+                    R = v2 / 1000;
+                end;
+                d = d;
+                return v2 or .2;
+            end;
+        end;
+        return .2; 
+    end;
+    r37 = true;
+    local function r38(arg1_3, ...)
+        r39 = arg1_3;
+        v2 = pcall(function(...)
+            local b = {
+                b[1],
+                162,
+                b[2],
+                b[3]
+            };
+            d = w[b[1]];
+            return d.IsFriendsWith(d, "UserId"); 
+        end);
+        if v2 then
+            n = R[2];
+        end;
+        return v2; 
+    end;
+    local function r40(...)
+        Y = math.huge;
+        Vector2.new(r24.ViewportSize.X / 2, r24.ViewportSize.Y / 2);
+        t = r31;
+        J = t[3];
+        t = t[1];
+        for J, p in t, ipairs(t.GetPlayers(t)) do
+            h = p ~= r25;
+            v3 = J;
+            if h and ("Character" and (v9.FindFirstChild(v9, "Head") and v9.FindFirstChildOfClass(v9, "Humanoid"))) then
+                h = r37;
+                if h then
+                    r38(p);
+                end;
+                if h then
+                else
+                    d = "Character";
+                    v9 = 25647648190119;
+                    d = d.FindFirstChildOfClass(d, "Humanoid").Health > 0;
+                    if d then
+                        d = r24;
+                        v9 = {
+                            d.WorldToViewportPoint(d, ("Character").Head.Position)
+                        };
+                        v5 = d.WorldToViewportPoint(d, ("Character").Head.Position);
+                        if v9[2] then
+                            v9 = (Vector2.new(v5.X, v5.Y) - Vector2.new(r24.ViewportSize.X / 2, R)).Magnitude;
+                            if v9 <= r32 then
+                                if v9 < math.huge then
+                                    Y = (v4 - v2)[A[I]];
+                                end;
+                            end;
+                        end;
+                    end;
+                end;
+            end; 
+        end;
+        return nil; 
+    end;
+    local function r41(arg1_4, arg2_4, ...)
+        v1 = arg1_4;
+        v2 = RaycastParams.new();
+        v2.FilterType = Enum.RaycastFilterType.Exclude;
+        v2.FilterDescendantsInstances = {
+            workspace.CurrentCamera,
+            r25.Character
+        };
+        d = workspace;
+        n = d.Raycast(d, v1, arg2_4 - v1, v2);
+        if n then
+            n = n.Instance;
+            if not n.IsDescendantOf(n, r30.Character) then
+                return true;
+            end;
+        end;
+        return false; 
+    end;
+    local function r42(...)
+        d = game;
+        n = d.GetService(d, "ReplicatedStorage");
+        v1 = n.FindFirstChild(n, "Remotes");
+        if not v1 then
+            return;
+        end;
+        Y = v1.FindFirstChild(v1, "Send") or v1.FindFirstChild(v1, "FireServer");
+        if not Y then
+            return;
+        end;
+        if type(hookfunction) == "function" then
+            r43 = hookfunction("FireServer", function(arg1_5, ...)
+                R = r27;
+                v2 = {...};
+                if R then
+                    t = v2[2] == "shoot_gun";
+                    if t then
+                        R = r30;
+                    end;
+                    d = {
+                        Q(Y)
+                    };
+                    n = t;
+                end;
+                if R then
+                    R = r30.Character;
+                    if R then
+                        R = r30.Character;
+                        n = R.FindFirstChild(R, "Head");
+                    end;
+                    J = r30.Character;
+                    J = J and J.FindFirstChild(J, "HumanoidRootPart");
+                    if R then
+                        p = r25.Character;
+                        if p then
+                            p = r25.Character;
+                            t = p.FindFirstChild(p, "Head");
+                        end;
+                        d = {
+                            Q(Y)
+                        };
+                    end;
+                    if R then
+                        t = r25.Character.Head;
+                        v3 = R.Position;
+                        if J then
+                            n = not r28;
+                        end;
+                        if J then
+                            d = r25;
+                            n = d.FindFirstChild(d, "PlayerGui");
+                            M = n.FindFirstChild(n, "NetworkStats");
+                            if M then
+                                n = M.FindFirstChild(M, "PingLabel");
+                            end;
+                            if M then
+                                d = M.PingLabel.Text;
+                                h = d.match(d, "%d+");
+                                if h then
+                                    v5 = tonumber(h) / 1000;
+                                end;
+                                d = d;
+                                p = h or .2;
+                            end;
+                            v3 = v3 + (J and J.FindFirstChild(J, "HumanoidRootPart")).Velocity * .2 * 1.2;
+                        end;
+                        r26(t.Position, v3);
+                        p = r25.Character.Head.Position;
+                        if r41(p, v3) then
+                            v2[4] = CFrame.new(math.huge, math.huge, math.huge);
+                        else
+                            v2[4] = CFrame.new(p, v3);
+                        end;
+                        v2[5] = {};
+                        for U = 1, 6 do
+                            B = v9;
+                            table.insert(v2[5], {
+                                [1] = {
+                                    ["Instance"] = R,
+                                    ["Normal"] = Vector3.new(0, 1, 0),
+                                    ["Position"] = v3
+                                }
+                            });
+                            r26(t.Position, v3); 
+                        end;
+                    end;
+                end;
+                return r43(arg1_5, unpack(v2)); 
+            end);
+        end; 
+    end;
+    r44 = 0;
+    SH = v3.RenderStepped;
+    SH.Connect(SH, function(...)
+        d = r33;
+        d.Visible = r27 or GoodGunEnabled;
+        d = r33;
+        d.Position = UDim2.new(0.5, 0, 0.5, 0);
+        d = r33;
+        d.Size = UDim2.new(0, r32 * 2, 0, r32 * 2);
+        d = (r44 + .005) % 1;
+        r44 = d;
+        n = r34;
+        n.Color = Color3.fromHSV(r44, 1, 1);
+        d = d;
+        if r27 or GoodGunEnabled then
+            r30 = r40();
+        end;
+        R = r30;
+        if R then
+            t = r30.Character;
+            if t then
+                t = r30.Character;
+                R = t.FindFirstChild(t, "Head");
+            end;
+            d = v1;
+            Y = t;
+        end;
+        d = d;
+        if R then
+            h = 20955495671326;
+            J = r25.Character;
+            if J then
+                J = r25.Character;
+                v2 = J.FindFirstChild(J, "Head");
+            end;
+            d = v2;
+            if J then
+                R = r24;
+                p = {
+                    R.WorldToViewportPoint(R, J.Position)
+                };
+                R = r24;
+                t = p[2];
+                J = R.WorldToViewportPoint(R, J.Position);
+                h = {
+                    R.WorldToViewportPoint(R, r30.Character.Head.Position)
+                };
+                v3 = R.WorldToViewportPoint(R, r30.Character.Head.Position);
+                if t then
+                    R = h[2];
+                end;
+                d = R;
+                if t then
+                    R = r35;
+                    R.Visible = true;
+                    R = r35;
+                    v5 = Vector2.new(r24.ViewportSize.X / 2, r24.ViewportSize.Y / 2);
+                    R.From = v5;
+                    R = r35;
+                    R.To = Vector2.new(v3.X, v3.Y);
+                else
+                    R = r35;
+                    R.Visible = false;
+                end;
+            end;
+        else
+            Y = r35;
+            Y.Visible = false;
+        end; 
+    end);
+    local function SH(arg1_6, arg2_6, ...)
+        Y = arg2_6;
+        d = r36;
+        if Y then
+            R = "Velocity";
+        end;
+        return arg1_6.Position + (Y or Vector3.zero) * d() * 1.15; 
+    end;
+    YH = v9.Tab(v9, {
+        ["Title"] = "Silent Aim",
+        ["Icon"] = "crosshair"
+    });
+    YH.Section(YH, {
+        ["Title"] = "Combat:"
+    });
+    YH.Toggle(YH, {
+        ["Title"] = "Silent Aim",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_7, ...)
+            v1 = arg1_7;
+            r27 = v1;
+            if v1 then
+                r42();
+            end; 
+        end
+    });
+    YH.Slider(YH, {
+        ["Title"] = "FOV: ",
+        ["Step"] = 1,
+        ["Value"] = {
+            ["Min"] = 20,
+            ["Max"] = 300,
+            ["Default"] = r32
+        },
+        ["Callback"] = function(arg1_8, ...)
+            r32 = tonumber(arg1_8) or 120;
+            print("FOV", r32); 
+        end
+    });
+    YH.Slider(YH, {
+        ["Title"] = "Shooting Distance",
+        ["Step"] = 50,
+        ["Value"] = {
+            ["Min"] = 500,
+            ["Max"] = 1500,
+            ["Default"] = r29
+        },
+        ["Callback"] = function(arg1_9, ...)
+            r29 = tonumber(arg1_9) or 1000; 
+        end
+    });
+    YH.Toggle(YH, {
+        ["Title"] = "Attack Anti-Aim 50%",
+        ["Desc"] = "เปิด เฉพาะตอนจะยิงคนที่ใช้ anti aim",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_10, ...)
+            r28 = arg1_10; 
+        end
+    });
+    YH.Toggle(YH, {
+        ["Title"] = "Ignore Friends",
+        ["Default"] = true,
+        ["Callback"] = function(arg1_11, ...)
+            r37 = arg1_11; 
+        end
+    });
+    aH = v9.Tab(v9, {
+        ["Title"] = "ESP",
+        ["Icon"] = "eye"
+    });
+    r45 = false;
+    r46 = false;
+    r47 = false;
+    aH.Section(aH, {
+        ["Title"] = "ESP:"
+    });
+    aH.Toggle(aH, {
+        ["Title"] = "Box ESP",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_12, ...)
+            r45 = arg1_12; 
+        end
+    });
+    aH.Toggle(aH, {
+        ["Title"] = "Name ESP",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_13, ...)
+            r46 = arg1_13; 
+        end
+    });
+    aH.Toggle(aH, {
+        ["Title"] = "Distance ESP",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_14, ...)
+            r47 = arg1_14; 
+        end
+    });
+    aH.Toggle(aH, {
+        ["Title"] = "Tracer ESP",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_15, ...)
+            tracerESPEnabled = arg1_15; 
+        end
+    });
+    r48 = {};
+    r49 = 0;
+    local function r50(arg1_16, ...)
+        Y.Thickness = 1.5;
+        Y.Color = Color3.fromHSV(r49, 1, 1);
+        Y.Transparency = 1;
+        Y.Visible = false;
+        d = r48;
+        d[arg1_16] = Drawing.new("Line"); 
+    end;
+    NH = r31;
+    xH = NH[3];
+    for xH, NH in NH[1], ipairs(NH.GetPlayers(NH)) do
+        lH = xH;
+        if NH ~= r25 then
+            r50(NH);
+        end; 
+    end;
+    lH = r31.PlayerAdded;
+    lH.Connect(lH, function(arg1_17, ...)
+        v1 = arg1_17;
+        if v1 ~= r25 then
+            r50(v1);
+        end; 
+    end);
+    lH = v3.RenderStepped;
+    lH.Connect(lH, function(...)
+        p = "\xc8";
+        Vector2.new(r24.ViewportSize.X / 2, r24.ViewportSize.Y);
+        r49 = (r49 + .005) % 1;
+        Y = t[1];
+        v2 = t[2];
+        for R, t in pairs(r48) do
+            p = tracerESPEnabled;
+            if p then
+                d = (r49 + .005) % 1;
+                n = R.Character and (B.FindFirstChild(B, "Head") and B.FindFirstChildOfClass(B, "Humanoid"));
+            end;
+            d = (r49 + .005) % 1;
+            if p then
+                n = R.Character;
+                n = n.FindFirstChildOfClass(n, "Humanoid").Health > 0;
+                if n then
+                    n = r24;
+                    v5 = {
+                        n.WorldToViewportPoint(n, R.Character.Head.Position)
+                    };
+                    p = n.WorldToViewportPoint(n, R.Character.Head.Position);
+                    if v5[2] then
+                        h = Vector2.new(r24.ViewportSize.X / 2, r24[r15[r16("\x80\x8a\x9cM\xe8\xfe9\xc5/R\xe0a", h)]][r15[v3]]);
+                        t.To = Vector2.new("X", "Y");
+                        t.Color = Color3.fromHSV(r49, 1, 1);
+                        t.Visible = true;
+                    else
+                        t.Visible = false;
+                    end;
+                else
+                    t.Visible = false;
+                end;
+            else
+                t.Visible = false;
+            end; 
+        end; 
+    end);
+    r51 = false;
+    aH.Toggle(aH, {
+        ["Title"] = "Health ESP",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_18, ...)
+            r51 = arg1_18; 
+        end
+    });
+    FH = game;
+    xH = FH.GetService(FH, "RunService");
+    if not xH.IsClient(xH) then
+        return;
+    end;
+    lH = game;
+    r52 = lH.GetService(lH, "Players");
+    FH = game;
+    r53 = FH.GetService(FH, "RunService");
+    xH = .1;
+    local function r54(arg1_19, ...)
+        v1 = arg1_19;
+        if v1 > .7 then
+            return Color3.new(0, 1, 0);
+        end;
+        if v1 > .3 then
+            return Color3.new(1, 1, 0);
+        end;
+        return Color3.new(1, 0, 0); 
+    end;
+    local function r55(arg1_20, ...)
+        Y = Instance.new("Highlight");
+        Y.Name = "HealthHighlight";
+        Y.FillTransparency = .8;
+        Y.OutlineTransparency = 0;
+        Y.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop;
+        Y.Parent = arg1_20;
+        return Y; 
+    end;
+    local function r56(arg1_21, arg2_21, ...)
+        Y = arg2_21;
+        v2 = arg1_21.Character;
+        if not v2 or not Y then
+            if Y then
+                Y.Destroy(Y);
+            end;
+            return;
+        end;
+        R = v2.FindFirstChildOfClass(v2, "Humanoid");
+        if not R then
+            Y.Destroy(Y);
+            return;
+        end;
+        t = r54(R.Health / R.MaxHealth);
+        n = t;
+        Y.FillColor = n;
+        Y.OutlineColor = t; 
+    end;
+    local function r57(arg1_22, ...)
+        r58 = arg1_22;
+        if r58 == r52.LocalPlayer then
+            return;
+        end;
+        r63 = true;
+        local function r64(...)
+            r63 = false;
+            if r60 then
+                n = r60;
+                n.Disconnect(n);
+            end;
+            if r62 then
+                v1 = r62;
+                v1.Disconnect(v1);
+            end;
+            if r59 then
+                Y = r59;
+                Y.Destroy(Y);
+            end; 
+        end;
+        local function p(arg1_23, ...)
+            r64();
+            v1 = arg1_23;
+            r63 = true;
+            r59 = r55(v1);
+            v2 = v1.WaitForChild(v1, "Humanoid");
+            n = v2.HealthChanged;
+            r60 = n.Connect(n, function(...)
+                r56(r58, r59); 
+            end);
+            n = v2.Died;
+            r62 = n.Connect(n, function(...)
+                r56(r58, r59); 
+            end);
+            r56(r58, r59); 
+        end;
+        d = r58.CharacterAdded;
+        r61 = d.Connect(d, p);
+        if r58.Character then
+            task.spawn(p, r58.Character);
+        end;
+        d = r58.AncestryChanged;
+        d.Connect(d, function(arg1_24, arg2_24, ...)
+            v1 = arg1_24;
+            if arg2_24 == nil then
+                r64();
+                d = r61;
+                if d then
+                    d = w[R];
+                    d.Disconnect(d);
+                end;
+            end; 
+        end); 
+    end;
+    zH = r52;
+    hH = zH[2];
+    BH = zH[3];
+    for BH, zH in ipairs(zH.GetPlayers(zH)) do
+        tH = BH;
+        if zH ~= r52.LocalPlayer then
+            task.spawn(r57, zH);
+        end; 
+    end;
+    tH = r52.PlayerAdded;
+    tH.Connect(tH, function(arg1_25, ...)
+        v1 = arg1_25;
+        if v1 ~= r52.LocalPlayer then
+            task.spawn(r57, v1);
+        end; 
+    end);
+    tH = r53.RenderStepped;
+    tH.Connect(tH, function(...)
+        v2 = r52;
+        Y = v2[3];
+        v1 = v2[2];
+        v2 = "ipairs";
+        for Y, J in ipairs(v2.GetPlayers(v2)) do
+            if J ~= r25 and J.Character then
+                d = J.Character;
+                if d.FindFirstChild(d, "HealthHighlight") then
+                    t.Enabled = r51;
+                end;
+            end; 
+        end; 
+    end);
+    r65 = {};
+    local function zH(...)
+        v2 = r65;
+        v1 = (193)[2];
+        v2 = (193)[1];
+        for Y, J in pairs(v2) do
+            if typeof(J) == "RBXScriptConnection" then
+                J.Disconnect(J);
+            end; 
+        end;
+        r65 = {}; 
+    end;
+    r66 = Vector3.new(3, 6, 2);
+    local function r67(arg1_26, ...)
+        r68 = arg1_26;
+        r69 = {};
+        for a = 1, 12 do
+            p.Color = Color3.new(1, 1, 1);
+            p.Thickness = 1;
+            p.Visible = false;
+            table.insert(r69, Drawing.new("Line")); 
+        end;
+        r70 = Drawing.new("Text");
+        d = r70;
+        d.Size = 12;
+        d = r70;
+        d.Center = true;
+        d = r70;
+        d.Outline = true;
+        d = r70;
+        d.Color = Color3.new(1, 1, 1);
+        d = r70;
+        d.Visible = false;
+        r71 = Drawing.new("Text");
+        d = r71;
+        d.Size = 10;
+        d = r71;
+        d.Center = true;
+        d = r71;
+        d.Outline = true;
+        d = r71;
+        d.Color = Color3.fromRGB(255, 255, 255);
+        d = r71;
+        d.Visible = false;
+        d = r53.RenderStepped;
+        table.insert(r65, d.Connect(d, function(...)
+            Y = r68.Character;
+            if not Y or not Y.FindFirstChild(Y, "HumanoidRootPart") then
+                v2 = r69;
+                Y = R[3];
+                v2 = R[1];
+                for Y, J in v2, pairs(v2) do
+                    J.Visible = false; 
+                end;
+                d = r70;
+                d.Visible = false;
+                d = r71;
+                d.Visible = false;
+                return;
+            end;
+            Y = r68.Character.HumanoidRootPart.CFrame;
+            v2 = r66 / 2;
+            h = Y * Vector3.new(v2.X, -v2.Y, v2.Z);
+            J = {};
+            d = ipairs;
+            M = h[3];
+            p = h[2];
+            for M, v5 in d({
+                Y * Vector3.new(-v2.X, v2.Y, -v2.Z),
+                Y * Vector3.new(v2.X, v2.Y, -v2.Z),
+                Y * Vector3.new(v2.X, v2.Y, v2.Z),
+                Y * Vector3.new(-v2.X, v2.Y, v2.Z),
+                Y * Vector3.new(-v2.X, -v2.Y, -v2.Z),
+                Y * Vector3.new(v2.X, -v2.Y, -v2.Z),
+                h,
+                Y * Vector3.new(-v2.X, -v2.Y, v2.Z)
+            }) do
+                d = r24;
+                v9 = {
+                    d.WorldToViewportPoint(d, v5)
+                };
+                B = d.WorldToViewportPoint(d, v5);
+                if not v9[2] or B.Z < 0 then
+                    t = false;
+                end;
+                J[M] = Vector2.new(B.X, B.Y); 
+            end;
+            if not true then
+                v5 = r69;
+                M = B[2];
+                p = B[1];
+                for h, v5 in pairs(v5) do
+                    v5.Visible = false; 
+                end;
+                v3 = r70;
+                v3.Visible = false;
+                v3 = r71;
+                v3.Visible = false;
+                return;
+            end;
+            M = {
+                2,
+                3
+            };
+            v5 = {
+                4,
+                1
+            };
+            v4 = {
+                6,
+                7
+            };
+            if r45 then
+                h = 6;
+                M = 5;
+                for v5, B in ipairs({
+                    {
+                        1,
+                        2
+                    },
+                    M,
+                    {
+                        3,
+                        4
+                    },
+                    v5,
+                    B,
+                    v4,
+                    {
+                        7,
+                        8
+                    },
+                    {
+                        8,
+                        5
+                    },
+                    {
+                        1,
+                        5
+                    },
+                    {
+                        2,
+                        6
+                    },
+                    {
+                        3,
+                        7
+                    },
+                    {
+                        4,
+                        8
+                    }
+                }) do
+                    v7 = r69[v5];
+                    d = d;
+                    if r27 and r30 == r68 then
+                        v7.Color = Color3.fromRGB(255, 0, 0);
+                    else
+                        v7.Color = Color3.fromRGB(255, 255, 255);
+                    end;
+                    H = J[B[1]];
+                    v7.To = J[B[2]];
+                    v7.Visible = true; 
+                end;
+            else
+                B = r69;
+                v5 = v4[3];
+                h = 7;
+                for v5, B in pairs(B) do
+                    p = v5;
+                    B.Visible = false; 
+                end;
+                M = d;
+                h = r46;
+                if h then
+                    h = r68.Character;
+                    p = h.FindFirstChild(h, "Head");
+                end;
+                d = M;
+                if p then
+                    p = r24;
+                    B = {
+                        p.WorldToViewportPoint(p, r68.Character.Head.Position + Vector3.new(0, 0.5, 0))
+                    };
+                    M = p.WorldToViewportPoint(p, r68.Character.Head.Position + Vector3.new(0, 0.5, 0));
+                    if B[2] then
+                        p = r70;
+                        p.Text = r68.Name;
+                        p = r70;
+                        p.Position = Vector2.new(M.X, M.Y - 16);
+                        p = r70;
+                        p.Visible = true;
+                    else
+                        p = r70;
+                        p.Visible = false;
+                    end;
+                else
+                    p = r70;
+                    p.Visible = false;
+                end;
+                if r47 then
+                    M = M;
+                    v9 = r25.Character;
+                    B = Vector3.new;
+                    if v9 then
+                        v9 = r25.Character;
+                        B = v9.FindFirstChild(v9, "HumanoidRootPart");
+                    end;
+                    d = M;
+                    d = M;
+                    M = r24;
+                    v4 = {
+                        M.WorldToViewportPoint(M, v1.Position - Vector3.new(0, 3, 0))
+                    };
+                    h = M.WorldToViewportPoint(M, v1.Position - Vector3.new(0, 3, 0));
+                    if v4[2] then
+                        M = r71;
+                        M.Text = string.format("%.0f Distance", B and (v1.Position - r25.Character.HumanoidRootPart.Position).Magnitude or 0);
+                        M = r71;
+                        M.Position = Vector2.new("X", "Y" + 4);
+                        M = r71;
+                        M.Visible = true;
+                    else
+                        M = r71;
+                        M.Visible = false;
+                    end;
+                else
+                    p = r71;
+                    p.Visible = false;
+                end;
+                return;
+            end; 
+        end)); 
+    end;
+    mH = v9.Tab(v9, {
+        ["Title"] = "Settings ",
+        ["Icon"] = "settings",
+        ["Locked"] = false
+    });
+    mH.Section(mH, {
+        ["Title"] = "Settings:"
+    });
+    mH.Button(mH, {
+        ["Title"] = "Boost FPS",
+        ["Callback"] = function(...)
+            d = game;
+            v1 = d.GetService(d, "Lighting");
+            d = workspace;
+            v1.GlobalShadows = false;
+            v1.FogEnd = 10000000000;
+            v1.Brightness = 0;
+            t = v1.GetChildren;
+            J = {
+                t(v1)
+            };
+            R = t[3];
+            v2 = t[2];
+            for R, v3 in pairs(Q(n)) do
+                t = R;
+                if v3.IsA(v3, "Atmosphere") or (v3.IsA(v3, "Sky") or (v3.IsA(v3, "SunRaysEffect") or v3.IsA(v3, "BloomEffect"))) then
+                    v3.Destroy(v3);
+                end; 
+            end;
+            t = workspace;
+            v3 = {
+                t.GetDescendants(t)
+            };
+            v2 = t[1];
+            R = t[2];
+            for J, v3 in pairs(Q(v3)) do
+                t = J;
+                r72 = v3;
+                M = r72;
+                h = M.IsA(M, "ParticleEmitter");
+                if h then
+                end; 
+            end;
+            if d.FindFirstChildOfClass(d, "Terrain") then
+                Y.WaterWaveSize = 0;
+                Y.WaterWaveSpeed = 0;
+                Y.WaterReflectance = 0;
+                Y.WaterTransparency = 1;
+            end; 
+        end
+    });
+    (function(...)
+        v2 = r52;
+        v1 = v2[2];
+        v2 = v2[1];
+        for Y, J in pairs(v2.GetPlayers(v2)) do
+            if J ~= r25 then
+                r67(J);
+            end; 
+        end;
+        d = r52.PlayerAdded;
+        d.Connect(d, function(arg1_27, ...)
+            r73 = arg1_27;
+            d = r73.CharacterAdded;
+            d.Connect(d, function(...)
+                local b = {
+                    6,
+                    212
+                };
+                wait(1);
+                r67(r73); 
+            end); 
+        end); 
+    end)();
+    mH.Button(mH, {
+        ["Title"] = "Rejoin",
+        ["Callback"] = function(...)
+            Y = game.JobId;
+            d = game;
+            v2 = d.GetService(d, "TeleportService");
+            v2.Teleport(v2, game.PlaceId, game.Players.LocalPlayer); 
+        end
+    });
+    local function r74(arg1_28, ...)
+        v1 = arg1_28;
+        v2 = "Part";
+        if v1.IsA(v1, v2) or (v1.IsA(v1, "MeshPart") or v1.IsA(v1, "Model")) then
+            Y = v1.Name;
+            v2 = Y.lower(Y);
+            if v2.match(v2, "road") or v2.match(v2, "street") then
+                v1.Destroy(v1);
+                return true;
+            end;
+        end;
+        J = "\xcf9,\x04\x03";
+        if v1.IsA(v1, "Model") then
+            J = v1.GetDescendants;
+            R = {
+                J(v1)
+            };
+            v2 = J[3];
+            Y = J[2];
+            for v2, t in ipairs(Q("ipairs")) do
+                J = v2;
+                if r74(t) then
+                end; 
+            end;
+        end;
+        return false; 
+    end;
+    mH.Button(mH, {
+        ["Title"] = "Remove Roads!!",
+        ["Callback"] = function(...)
+            v2 = workspace;
+            Y = v2[3];
+            v2 = v2[1];
+            for Y, J in v2, ipairs(v2.GetDescendants(v2)) do
+                r74(J); 
+            end;
+            print("All roads removed!"); 
+        end
+    });
+    UH = game;
+    r75 = UH.GetService(UH, "TeleportService");
+    WH = game;
+    r76 = WH.GetService(WH, "HttpService");
+    r77 = game.PlaceId;
+    local function r78(...)
+        v1 = {};
+        d = pcall;
+        v2 = d(function(...)
+            d = game;
+            return d.HttpGet(d, "https://games.roblox.com/v1/games/" .. r77 .. "/servers/Public?sortOrder=Asc&limit=100"); 
+        end);
+        if v2 then
+            d = r76;
+            R = d.JSONDecode(d, R[2]);
+            if R then
+                n = R.data;
+            end;
+            if R then
+                p = "data";
+                v3 = R[p];
+                t = p[3];
+                v3 = p[1];
+                for t, M in v3, ipairs(v3) do
+                    p = t;
+                    if M.playing < M.maxPlayers then
+                        table.insert({}, M.id);
+                    end; 
+                end;
+            end;
+        end;
+        d = #v1 > 0;
+        if d then
+            R = v1[math.random(1, #v1)];
+            print("[Server Hop] Hopping to server: " .. R);
+            d = r75;
+            d.TeleportToPlaceInstance(d, r77, R, game.Players.LocalPlayer);
+        end; 
+    end;
+    mH.Button(mH, {
+        ["Title"] = "Server Hop",
+        ["Callback"] = function(...)
+            r78(); 
+        end
+    });
+    mH.Button(mH, {
+        ["Title"] = "Claim All Quests",
+        ["Callback"] = function(...)
+            task.spawn(function(...)
+                Y = pcall(function(...)
+                    d = game;
+                    d = game;
+                    r79 = d.GetService(d, "ReplicatedStorage");
+                    v2 = d.GetService(d, "Players").LocalPlayer;
+                    r80 = (function(...)
+                        d = ipairs;
+                        v3 = getgc;
+                        if v3 then
+                            J = getgc(true);
+                        end;
+                        d = t;
+                        v2 = v3 or nil;
+                        Y = R[3];
+                        v1 = R[2];
+                        for Y, J in R("ipairs") do
+                            if typeof(J) == "table" and (rawget(J, "event") and rawget(J, "func")) then
+                                return J;
+                            end; 
+                        end;
+                        return nil; 
+                    end)();
+                    if not r80 then
+                        warn("CounterTable ไม่พบ");
+                        return;
+                    end;
+                    local function t(...)
+                        d = r80;
+                        J = r80;
+                        d.func = (r80.func or 0) + 1;
+                        n = r79;
+                        v2 = n.WaitForChild(n, "Remotes");
+                        v2 = v2.WaitForChild(v2, "Get");
+                        return v2.InvokeServer(v2, r80.func, table.unpack({
+                            select(-3, ...)
+                        })); 
+                    end;
+                    d = v2.WaitForChild(v2, "PlayerGui");
+                    n = d.WaitForChild(d, "Quests");
+                    d = n.WaitForChild(n, "QuestsHolder");
+                    v3 = d.WaitForChild(d, "QuestsScrollingFrame");
+                    v5 = v3.GetChildren;
+                    h = {
+                        v5(v3)
+                    };
+                    h = v5[1];
+                    p = v5[2];
+                    for M, B in ipairs(Q(h)) do
+                        v5 = M;
+                        if B.IsA(B, "Frame") or (B.IsA(B, "TextButton") or B.IsA(B, "ImageButton")) then
+                            (function(...)
+                                d = r80;
+                                J = r80;
+                                d.func = (r80.func or 0) + 1;
+                                n = r79;
+                                v2 = n.WaitForChild(n, "Remotes");
+                                v2 = v2.WaitForChild(v2, "Get");
+                                return v2.InvokeServer(v2, r80.func, table.unpack({
+                                    select(-3, ...)
+                                })); 
+                            end)("claim_quest", "Name");
+                            task.wait(.2);
+                        end; 
+                    end; 
+                end);
+                if not Y then
+                    warn("เกิดข้อผิดพลาด: " .. tostring(v2[2]));
+                end; 
+            end); 
+        end
+    });
+    r81 = false;
+    mH.Toggle(mH, {
+        ["Title"] = "Show FPS",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_29, ...)
+            r81 = arg1_29;
+            if r81 then
+                if not r83 then
+                    r83 = Instance.new("ScreenGui");
+                    n = r83;
+                    n.Name = "FPSGui";
+                    n = r83;
+                    n.ResetOnSpawn = false;
+                    n = r83;
+                    R = game;
+                    n.Parent = R.GetService(R, "CoreGui");
+                    r82 = Instance.new("TextLabel");
+                    n = r82;
+                    n.Size = UDim2.new(0, 100, 0, 30);
+                    n = r82;
+                    n.Position = UDim2.new(1, -10, 0, 10);
+                    n = r82;
+                    n.AnchorPoint = Vector2.new(1, 0);
+                    n = r82;
+                    n.BackgroundTransparency = 1;
+                    n = r82;
+                    n.TextColor3 = Color3.fromRGB(255, 255, 255);
+                    n = r82;
+                    n.TextScaled = true;
+                    n = r82;
+                    n.Font = Enum.Font.SourceSans;
+                    n = r82;
+                    n.FontFace = Font.new("rbxasset://fonts/families/SourceSansThin.json");
+                    n = r82;
+                    n.Text = "FPS: 0";
+                    n = r82;
+                    n.Parent = r83;
+                end;
+            else
+                if r83 then
+                    n = r83;
+                    n.Destroy(n);
+                end;
+                return;
+            end; 
+        end
+    });
+    r84 = tick();
+    r85 = 0;
+    r86 = 1;
+    CH = game;
+    KH = CH.GetService(CH, "RunService").RenderStepped;
+    KH.Connect(KH, function(...)
+        if r81 and r82 then
+            r85 = r85 + 1;
+            v1 = tick();
+            if v1 - r84 >= r86 then
+                n = r82;
+                n.Text = "FPS: " .. math.floor(r85 / (v1 - r84));
+                r85 = 0;
+                r84 = v1;
+            end;
+        end; 
+    end);
+    r87 = game.Players.LocalPlayer;
+    KH = r87;
+    rH = Instance.new("ScreenGui");
+    rH.Name = "PingDisplay";
+    ZH = KH.WaitForChild(KH, "PlayerGui");
+    rH.Parent = ZH;
+    r88 = Instance.new("TextLabel");
+    ZH = r88;
+    ZH.Size = UDim2.new(0, 150, 0, 25);
+    ZH = r88;
+    ZH.Position = UDim2.new(0.5, 0, 0, 1);
+    ZH = r88;
+    ZH.AnchorPoint = Vector2.new(0.5, 0);
+    ZH = r88;
+    ZH.BackgroundTransparency = 1;
+    ZH = r88;
+    ZH.TextColor3 = Color3.fromRGB(255, 255, 255);
+    ZH = r88;
+    ZH.Font = Enum.Font.Gotham;
+    ZH = r88;
+    ZH.TextSize = 16;
+    ZH = r88;
+    ZH.TextStrokeTransparency = .7;
+    ZH = r88;
+    ZH.Text = "Ping: ...";
+    ZH = r88;
+    ZH.Visible = false;
+    ZH = r88;
+    ZH.Parent = rH;
+    mH.Toggle(mH, {
+        ["Title"] = "Show Ping",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_30, ...)
+            d = r88;
+            d.Visible = arg1_30; 
+        end
+    });
+    ZH = r53.RenderStepped;
+    ZH.Connect(ZH, function(...)
+        v1 = "Visible";
+        if r88[v1] then
+            Y = r87;
+            d = r88;
+            v1 = math.floor(Y.GetNetworkPing(Y) * 1000);
+            d.Text = "Ping: " .. v1 .. " ms";
+            if v1 < 100 then
+                d = r88;
+                d.TextColor3 = Color3.fromRGB(0, 255, 0);
+            else
+                if math.floor(Y.GetNetworkPing(Y) * 1000) < 200 then
+                    d = r88;
+                    d.TextColor3 = Color3.fromRGB(255, 255, 0);
+                else
+                    d = r88;
+                    d.TextColor3 = Color3.fromRGB(255, 0, 0);
+                end;
+            end;
+        end; 
+    end);
+    ZH = v9.Tab(v9, {
+        ["Title"] = "Players",
+        ["Icon"] = "move"
+    });
+    ZH.Section(ZH, {
+        ["Title"] = "Player:"
+    });
+    DH = game;
+    DH = game;
+    DH = game;
+    gt = DH.GetService(DH, "UserInputService");
+    r89 = DH.GetService(DH, "Players").LocalPlayer;
+    Pt = r89.Character;
+    if Pt then
+        Pt = r89.Character;
+        DH = Pt.FindFirstChild(Pt, "HumanoidRootPart");
+    end;
+    r90 = Pt;
+    r91 = false;
+    r92 = 40;
+    DH = r89.CharacterAdded;
+    DH.Connect(DH, function(arg1_31, ...)
+        v1 = arg1_31;
+        r90 = v1.WaitForChild(v1, "HumanoidRootPart"); 
+    end);
+    getgenv();
+    bt.FlyJumpEnabled = false;
+    ZH.Toggle(ZH, {
+        ["Title"] = "Fly Jump",
+        ["Default"] = false,
+        ["Callback"] = function(arg1_32, ...)
+            n = getgenv();
+            n.FlyJumpEnabled = arg1_32;
+            r91 = false; 
+        end
+    });
+    DH = gt.JumpRequest;
+    DH.Connect(DH, function(...)
+        if getgenv().FlyJumpEnabled then
+            r91 = true;
+        end; 
+    end);
+    DH = gt.TouchEnded;
+    DH.Connect(DH, function(arg1_33, ...)
+        v1 = arg1_33;
+        if getgenv().FlyJumpEnabled then
+            r91 = false;
+        end; 
+    end);
+    DH = DH.GetService(DH, "RunService").RenderStepped;
+    DH.Connect(DH, function(...)
+        if getgenv().FlyJumpEnabled and (r91 and r90) then
+            v1 = r90.Position;
+            d = workspace;
+            d = workspace;
+            if not d.FindPartOnRay(d, Ray.new(v1, Vector3.new(0, 10, 0)), r89.Character) and not d.FindPartOnRay(d, Ray.new(v1, r90.CFrame.LookVector * 10), r89.Character) then
+                d = r90;
+                d.Velocity = Vector3.new(r90.Velocity.X, r92, r90.Velocity.Z);
+            end;
+        end; 
+    end);
+    getgenv();
+    bt.InfiniteSprint = false;
+    DH = game;
+    DH = game;
+    qt[14] = 24655374314713;
+    r93 = DH.GetService(DH, "ReplicatedStorage");
+    ct = game;
+    r94 = ct.GetService(ct, "RunService");
+    r95 = DH.GetService(DH, "Players").LocalPlayer;
+    pcall(function(...)
+        v2 = getgc;
+        Y = v2[3];
+        v1 = v2[2];
+        v2 = "ipairs";
+        for Y, J in ipairs(v2(true)) do
+            if typeof(J) == "table" and (rawget(J, "event") and rawget(J, "func")) then
+                r96 = J;
+                break;
+            end; 
+        end; 
+    end);
+    local function r99(...)
+        r100 = {
+            select(0, ...)
+        };
+        d = r96;
+        if d then
+            d = r96;
+            J = d;
+            d.event = (r96.event or 0) + 1;
+            pcall(function(...)
+                d = r93;
+                n = d.WaitForChild(d, "Remotes");
+                v1 = n.WaitForChild(n, "Send");
+                v1.FireServer(v1, r96.event, unpack(r100)); 
+            end);
+        end; 
+    end;
+    local function r101(...)
+        R = {
+            pcall(function(...)
+                return require(r93.Modules.Game.Sprint); 
+            end)
+        };
+        v1 = pcall(function(...)
+            return require(r93.Modules.Game.Sprint); 
+        end);
+        r98 = R[2];
+        if not v1 or not r98 then
+            warn("Sprint module not found!");
+            return false;
+        end;
+        if r98.sprint_bar then
+            v2 = r98.sprint_bar;
+            v2.update = function(...)
+ 
+            end;
+            v2.set = function(...)
+ 
+            end;
+        end;
+        return true; 
+    end;
+    local function r102(...)
+        if not r101() then
+            return;
+        end;
+        d = r97;
+        if d then
+            d = r97;
+            d.Disconnect(d);
+        end;
+        d = r94.Heartbeat;
+        r97 = d.Connect(d, function(...)
+            if not getgenv().InfiniteSprint then
+                return;
+            end;
+            v1 = r95.Character;
+            if v1 then
+                n = v1.FindFirstChild(v1, "Humanoid");
+            end;
+            if v1 then
+                r99("set_sprinting_1", v1.Humanoid.MoveDirection.Magnitude > .1);
+            end; 
+        end); 
+    end;
+    local function r103(...)
+        if r97 then
+            d = r97;
+            d.Disconnect(d);
+        end;
+        r99("set_sprinting_1", false); 
+    end;
+    qt[1] = r95;
+    qt[2] = "CharacterAdded";
+    Vt = qt[1].CharacterAdded;
+    qt[1] = "Connect";
+    qt[2] = function(...)
+        task.wait(1);
+        if getgenv().InfiniteSprint then
+            r102();
+        end; 
+    end;
+    qt[1] = Vt[qt[1]];
+    qt[1] = qt[1](Vt, qt[2]);
+    qt[5] = false;
+    qt[9] = 25639954083491;
+    qt[9] = function(arg1_34, ...)
+        v1 = arg1_34;
+        n = getgenv();
+        n.InfiniteSprint = v1;
+        if v1 then
+            r102();
+        else
+            r103();
+        end; 
+    end;
+    qt[1] = {
+        ["Title"] = "Infinite Stamina",
+        ["Default"] = qt[5],
+        ["Desc"] = "rejoin if you get teleported-ถ้าติดเทเลพอตให้ rejoin",
+        ["Callback"] = qt[9]
+    };
+    ZH.Toggle(ZH, qt[1]);
+    qt[11] = "\r\xbfh\xfb\xe9\xacك";
+    qt[1] = 178;
+    w[qt[1]] = false;
+    qt[8] = 30282894915349;
+    qt[6] = false;
+    qt[8] = function(arg1_35, ...)
+        w[qt[1]] = arg1_35; 
+    end;
+    qt[2] = {
+        ["Title"] = "Speed Hack",
+        ["Default"] = qt[6],
+        ["Callback"] = qt[8]
+    };
+    ZH.Toggle(ZH, qt[2]);
+    qt[2] = "game";
+    Vt = Env[qt[2]];
+    qt[2] = "GetService";
+    qt[2] = Vt[qt[2]];
+    qt[2] = qt[2](Vt, "Players");
+    qt[3] = "game";
+    Vt = Env[qt[3]];
+    qt[3] = "GetService";
+    qt[3] = Vt[qt[3]];
+    qt[3] = qt[3](Vt, "RunService");
+    qt[4] = "game";
+    Vt = Env[qt[4]];
+    qt[10] = 32408063523571;
+    qt[4] = "GetService";
+    qt[4] = Vt[qt[4]];
+    qt[4] = qt[4](Vt, "UserInputService");
+    qt[13] = "\x98n\xbai,|\xc7\n\xa5";
+    r104 = qt[4];
+    qt[4] = qt[2].LocalPlayer;
+    qt[6] = w[Y];
+    qt[5] = 180;
+    w[qt[5]] = qt[4];
+    qt[8] = w[qt[5]];
+    qt[12] = 24655374314713;
+    qt[9] = "Character";
+    qt[7] = qt[8].Character;
+    qt[4] = qt[7];
+    if qt[7] then
+        qt[6] = 115;
+        w[qt[6]] = qt[4];
+        qt[4] = w[qt[6]];
+        qt[7] = "WaitForChild";
+        qt[7] = qt[4][qt[7]];
+        qt[7] = qt[7](qt[4], "HumanoidRootPart");
+        qt[4] = 116;
+        w[qt[4]] = qt[7];
+        qt[7] = w[qt[6]];
+        qt[8] = "WaitForChild";
+        qt[8] = qt[7][qt[8]];
+        qt[8] = qt[8](qt[7], "Humanoid");
+        qt[9] = 117;
+        qt[7] = 118;
+        qt[11] = 119;
+        qt[10] = 120;
+        w[qt[7]] = qt[8];
+        qt[8] = 9;
+        w[qt[9]] = qt[8];
+        qt[8] = 50;
+        w[qt[10]] = qt[8];
+        qt[8] = false;
+        w[qt[11]] = qt[8];
+        qt[12] = r104;
+        qt[13] = "InputBegan";
+        qt[8] = qt[12].InputBegan;
+        qt[12] = "Connect";
+        qt[13] = function(arg1_36, arg2_36, ...)
+            Y = arg2_36;
+            if arg1_36.KeyCode == Enum.KeyCode.LeftShift then
+                w[qt[11]] = true;
+            end; 
+        end;
+        qt[12] = qt[8][qt[12]];
+        qt[12] = qt[12](qt[8], qt[13]);
+        qt[12] = r104;
+        qt[13] = "InputEnded";
+        qt[8] = qt[12].InputEnded;
+        qt[12] = "Connect";
+        qt[12] = qt[8][qt[12]];
+        qt[13] = function(arg1_37, arg2_37, ...)
+            Y = arg2_37;
+            if arg1_37.KeyCode == Enum.KeyCode.LeftShift then
+                w[qt[11]] = false;
+            end; 
+        end;
+        qt[12] = qt[12](qt[8], qt[13]);
+        qt[13] = function(arg1_38, ...)
+            d = not w[qt[1]];
+            if d then
+                return;
+            end;
+            Y = d;
+            if not (w[qt[4]] and (w[qt[7]] and w[qt[7]].MoveDirection.Magnitude > 0)) then
+                return;
+            end;
+            d = w[qt[7]].MoveDirection.Unit;
+            J = w[qt[11]];
+            R = d;
+            if J then
+                v2 = w[qt[10]];
+            end;
+            d = R;
+            v2 = J or w[qt[9]];
+            d = w[qt[4]];
+            d.CFrame = w[qt[4]].CFrame + d * v2 * arg1_38; 
+        end;
+        qt[8] = qt[3].RenderStepped;
+        qt[12] = "Connect";
+        qt[12] = qt[8][qt[12]];
+        qt[12] = qt[12](qt[8], qt[13]);
+        qt[12] = w[qt[5]];
+        qt[13] = "CharacterAdded";
+        qt[8] = qt[12].CharacterAdded;
+        qt[13] = function(arg1_39, ...)
+            v1 = arg1_39;
+            w[qt[6]] = v1;
+            w[qt[4]] = v1.WaitForChild(v1, "HumanoidRootPart");
+            w[qt[7]] = v1.WaitForChild(v1, "Humanoid"); 
+        end;
+        qt[12] = "Connect";
+        qt[12] = qt[8][qt[12]];
+        qt[12] = qt[12](qt[8], qt[13]);
+        qt[8] = false;
+        qt[24] = 8918285504568;
+        qt[12] = 121;
+        w[qt[12]] = qt[8];
+        qt[8] = "Toggle";
+        qt[19] = 27018046419237;
+        qt[19] = function(arg1_40, ...)
+            w[qt[12]] = arg1_40;
+            Y = w[qt[5]].Character;
+            if Y then
+                v2 = Y.FindFirstChild(Y, "HumanoidRootPart");
+                if v2 then
+                    R = v2.FindFirstChild(v2, "CharacterBillboardGui");
+                    if R then
+                        R.Enabled = not w[qt[12]];
+                    end;
+                end;
+            end; 
+        end;
+        qt[17] = false;
+        qt[8] = ZH[qt[8]];
+        qt[13] = {
+            ["Title"] = "Hide Name",
+            ["Default"] = qt[17],
+            ["Callback"] = qt[19]
+        };
+        qt[8] = qt[8](ZH, qt[13]);
+        qt[13] = w[qt[5]];
+        qt[14] = "CharacterAdded";
+        qt[8] = qt[13].CharacterAdded;
+        qt[13] = "Connect";
+        qt[13] = qt[8][qt[13]];
+        qt[14] = function(arg1_41, ...)
+            v1 = arg1_41;
+            task.wait(0.5);
+            Y = v1.WaitForChild(v1, "HumanoidRootPart", 5);
+            if Y then
+                v2 = Y.FindFirstChild(Y, "CharacterBillboardGui");
+                if v2 then
+                    v2.Enabled = not w[qt[12]];
+                end;
+            end; 
+        end;
+        qt[13] = qt[13](qt[8], qt[14]);
+        qt[13] = "game";
+        qt[8] = Env[qt[13]];
+        qt[13] = "GetService";
+        qt[23] = "0\xc0\x86\xb3\xa2\xad\x85\xf1+";
+        qt[13] = qt[8][qt[13]];
+        qt[13] = qt[13](qt[8], "Players");
+        qt[14] = "game";
+        qt[8] = Env[qt[14]];
+        qt[14] = "GetService";
+        qt[14] = qt[8][qt[14]];
+        qt[14] = qt[14](qt[8], "RunService");
+        qt[15] = "game";
+        qt[8] = Env[qt[15]];
+        qt[15] = "GetService";
+        qt[15] = qt[8][qt[15]];
+        qt[15] = qt[15](qt[8], "ReplicatedStorage");
+        qt[20] = "I B\xcaG\x98?c\xae\xab\xdf";
+        qt[21] = 18061788815578;
+        qt[8] = 122;
+        w[qt[8]] = qt[15];
+        qt[17] = qt[6];
+        qt[15] = qt[13].LocalPlayer;
+        qt[22] = 8918285504568;
+        qt[19] = "Character";
+        qt[18] = qt[15].Character;
+        qt[16] = qt[18];
+        if qt[18] then
+            d = qt[17];
+            qt[17] = 199;
+            w[qt[17]] = qt[16];
+            qt[16] = w[qt[17]];
+            qt[24] = 11006585590789;
+            qt[18] = "WaitForChild";
+            qt[22] = 11006585590789;
+            qt[18] = qt[16][qt[18]];
+            qt[18] = qt[18](qt[16], "HumanoidRootPart");
+            qt[19] = 200;
+            qt[16] = 201;
+            w[qt[16]] = qt[18];
+            qt[20] = 202;
+            qt[18] = false;
+            w[qt[19]] = qt[18];
+            qt[18] = nil;
+            qt[22] = function(...)
+                v2 = getgc;
+                v1 = v2[2];
+                v2 = v2[1];
+                for Y, J in ipairs(v2(true)) do
+                    if typeof(J) == "table" and (rawget(J, "event") and rawget(J, "func")) then
+                        w[qt[20]] = J;
+                        break;
+                    end; 
+                end; 
+            end;
+            w[qt[20]] = qt[18];
+            qt[21] = "pcall";
+            qt[18] = Env[qt[21]];
+            qt[21] = qt[18](qt[22]);
+            qt[18] = 203;
+            qt[21] = function(...)
+                Y = not w[qt[20]];
+                if Y then
+                    if n then
+                        return;
+                    end;
+                    r105 = {
+                        select(0, ...)
+                    };
+                    d = w[qt[20]];
+                    J = d;
+                    d.func = (w[qt[20]].func or 0) + 1;
+                    t = {
+                        pcall(function(...)
+                            d = w[qt[8]];
+                            n = d.WaitForChild(d, "Remotes");
+                            v1 = n.WaitForChild(n, "Get");
+                            return v1.InvokeServer(v1, w[qt[20]].func, unpack(r105)); 
+                        end)
+                    };
+                    R = t[2];
+                    if not pcall(function(...)
+                        d = w[qt[8]];
+                        n = d.WaitForChild(d, "Remotes");
+                        v1 = n.WaitForChild(n, "Get");
+                        return v1.InvokeServer(v1, w[qt[20]].func, unpack(r105)); 
+                    end) then
+                        warn("[NetGet Error]", R);
+                    end;
+                    return R;
+                else
+                    n = not w[qt[20]].func;
+                end; 
+            end;
+            w[qt[18]] = qt[21];
+            qt[21] = function(...)
+                if not w[qt[19]] then
+                    return;
+                end;
+                p = 24877044264256;
+                v1 = workspace;
+                v1 = v1.FindFirstChild(v1, "DroppedItems") or v1.FindFirstChild(v1, "DroppedItem");
+                if not v1 then
+                    return;
+                end;
+                J = v1.GetChildren;
+                R = {
+                    J(v1)
+                };
+                R = J[1];
+                v2 = J[3];
+                for v2, t in R, ipairs(Q(R)) do
+                    J = v2;
+                    r106 = t;
+                    if r106.Name == "Money" then
+                    end;
+                    p = r106;
+                    if p.IsA(p, "Model") and p.FindFirstChildWhichIsA(p, "BasePart") then
+                        h = r106.GetPivot;
+                        if h then
+                            h = r106;
+                            p = h.GetPivot(h);
+                        end;
+                        d = w[t].Name == "Money";
+                        if p then
+                            if (w[qt[16]].Position - v3.Position).Magnitude <= 15 then
+                                pcall(function(...)
+                                    w[qt[18]]("pickup_dropped_item", r106); 
+                                end);
+                            end;
+                        else
+                            p = r106;
+                            v3 = p.GetModelCFrame(p);
+                        end;
+                    end; 
+                end; 
+            end;
+            qt[22] = qt[15].CharacterAdded;
+            qt[24] = function(arg1_42, ...)
+                w[qt[17]] = arg1_42;
+                n = w[qt[17]];
+                w[qt[16]] = n.WaitForChild(n, "HumanoidRootPart"); 
+            end;
+            qt[23] = "Connect";
+            qt[23] = qt[22][qt[23]];
+            qt[23] = qt[23](qt[22], qt[24]);
+            qt[22] = qt[14].Heartbeat;
+            qt[23] = "Connect";
+            qt[23] = qt[22][qt[23]];
+            qt[23] = qt[23](qt[22], qt[21]);
+            qt[24] = "Title";
+            qt[22] = "Toggle";
+            qt[29] = 24437226597491;
+            qt[29] = function(arg1_43, ...)
+                w[qt[19]] = arg1_43; 
+            end;
+            qt[22] = ZH[qt[22]];
+            qt[27] = false;
+            qt[23] = {
+                ["Title"] = "Auto Pickup",
+                ["Default"] = qt[27],
+                ["Callback"] = qt[29]
+            };
+            qt[24] = function(...)
+                v2 = {
+                    pcall(function(...)
+                        return require(w[qt[8]].Modules.Game.CrateSystem.Crate); 
+                    end)
+                };
+                v1 = v2[2];
+                Y = pcall(function(...)
+                    return require(w[qt[8]].Modules.Game.CrateSystem.Crate); 
+                end);
+                if Y then
+                    if v1 then
+                        J = v1.spinning;
+                        v2 = J and v1.spinning.get();
+                        d = pcall;
+                    end;
+                    n = v1;
+                    d = pcall;
+                end;
+                if Y then
+                    v1.skip_spin();
+                end; 
+            end;
+            qt[22] = qt[22](ZH, qt[23]);
+            qt[23] = 204;
+            qt[22] = false;
+            w[qt[23]] = qt[22];
+            qt[22] = 205;
+            w[qt[22]] = qt[24];
+            qt[24] = function(...)
+                d = w[qt[8]];
+                v1 = d.FindFirstChild(d, "Remotes");
+                if v1 then
+                    d = v1.FindFirstChild(v1, "Send");
+                    if d then
+                        n = d.IsA(d, "RemoteEvent");
+                    end;
+                    if d then
+                        d = d.OnClientEvent;
+                        d.Connect(d, function(...)
+                            v1 = {
+                                c(1, Q(L))
+                            };
+                            if w[qt[23]] then
+                                task.spawn(w[qt[22]]);
+                            end; 
+                        end);
+                    end;
+                end; 
+            end;
+            qt[25] = qt[24]();
+            qt[32] = 19465432916840;
+            qt[25] = "Toggle";
+            qt[30] = false;
+            qt[25] = ZH[qt[25]];
+            qt[32] = function(arg1_44, ...)
+                w[qt[23]] = arg1_44; 
+            end;
+            qt[26] = {
+                ["Title"] = "Auto Skip Spin",
+                ["Default"] = qt[30],
+                ["Callback"] = qt[32]
+            };
+            qt[29] = "game";
+            qt[25] = qt[25](ZH, qt[26]);
+            qt[26] = 206;
+            qt[25] = 18;
+            w[qt[26]] = qt[25];
+            qt[28] = 207;
+            qt[25] = false;
+            qt[27] = 208;
+            w[qt[27]] = qt[25];
+            qt[25] = .15;
+            w[qt[28]] = qt[25];
+            qt[25] = Env[qt[29]];
+            qt[29] = "GetService";
+            qt[29] = qt[25][qt[29]];
+            qt[29] = qt[29](qt[25], "Players");
+            qt[25] = 209;
+            qt[30] = "game";
+            w[qt[25]] = qt[29];
+            qt[29] = Env[qt[30]];
+            qt[30] = "GetService";
+            qt[30] = qt[29][qt[30]];
+            qt[30] = qt[30](qt[29], "ReplicatedStorage");
+            qt[31] = w[qt[25]];
+            qt[29] = qt[31].LocalPlayer;
+            qt[31] = 210;
+            w[qt[31]] = qt[29];
+            qt[29] = "FindFirstChild";
+            qt[29] = qt[30][qt[29]];
+            qt[29] = qt[29](qt[30], "Remotes");
+            qt[32] = not qt[29];
+            if qt[32] then
+                return;
+            end;
+            qt[38] = 8579851800475;
+            qt[37] = "U\xe7\"\x93";
+            qt[32] = "FindFirstChild";
+            qt[32] = qt[29][qt[32]];
+            qt[32] = qt[32](qt[29], "Send");
+            qt[33] = 21;
+            w[qt[33]] = qt[32];
+            qt[34] = w[qt[33]];
+            qt[32] = not qt[34];
+            if qt[32] then
+                return;
+            end;
+            qt[32] = function(...)
+                v2 = getgc;
+                v1 = v2[2];
+                Y = v2[3];
+                v2 = "ipairs";
+                for Y, J in ipairs(v2(true)) do
+                    if typeof(J) == "table" and (rawget(J, "event") and rawget(J, "func")) then
+                        return J;
+                    end; 
+                end;
+                return nil; 
+            end;
+            qt[34] = qt[32]();
+            qt[35] = 161;
+            w[qt[35]] = qt[34];
+            qt[36] = w[qt[35]];
+            qt[34] = not qt[36];
+            if qt[34] then
+                return;
+            end;
+            qt[38] = function(...)
+                v1 = w[qt[31]].Character;
+                if not v1 then
+                    return nil;
+                end;
+                J = v1.GetChildren;
+                R = {
+                    J(v1)
+                };
+                v2 = J[3];
+                Y = J[2];
+                for v2, t in ipairs(Q("ipairs")) do
+                    J = v2;
+                    if t.IsA(t, "Tool") then
+                        return t;
+                    end; 
+                end;
+                return nil; 
+            end;
+            qt[34] = 22;
+            qt[36] = function(arg1_45, arg2_45, arg3_45, arg4_45, arg5_45, ...)
+                d = w[qt[35]];
+                p = d;
+                d.event = (w[qt[35]].event or 0) + 1;
+                n = w[qt[33]];
+                n.FireServer(n, w[qt[35]].event, unpack({
+                    arg1_45,
+                    arg2_45,
+                    arg3_45,
+                    arg4_45,
+                    arg5_45
+                })); 
+            end;
+            qt[40] = "task";
+            qt[37] = function(arg1_46, ...)
+                v1 = arg1_46;
+                Y = w[qt[31]].Character;
+                if not Y or not Y.PrimaryPart then
+                    return {};
+                end;
+                v2 = Y.PrimaryPart.Position;
+                v3 = w[qt[25]];
+                J = v3[2];
+                v3 = v3[1];
+                for t, M in ipairs(v3.GetPlayers(v3)) do
+                    p = t;
+                    if M ~= w[qt[31]] and (M.Character and M.Character.PrimaryPart) then
+                        if (M.Character.PrimaryPart.Position - ("PrimaryPart").Position).Magnitude <= arg1_46 then
+                            table.insert({}, M);
+                        end;
+                    end; 
+                end;
+                return {}; 
+            end;
+            w[qt[34]] = qt[36];
+            qt[36] = 23;
+            w[qt[36]] = qt[37];
+            qt[37] = 24;
+            w[qt[37]] = qt[38];
+            qt[39] = Env[qt[40]];
+            qt[40] = "spawn";
+            qt[38] = qt[39].spawn;
+            qt[40] = function(...)
+                while task.wait(w[qt[28]]) do
+                    if not w[qt[27]] then
+                        W = "RightUpperArm";
+                        T = "RightLowerArm";
+                        K = "RightHand";
+                        I = W[2];
+                        H = W[1];
+                        for v8, T in ipairs({
+                            {
+                                "LeftUpperArm",
+                                "LeftLowerArm"
+                            },
+                            {
+                                "LeftLowerArm",
+                                "LeftHand"
+                            },
+                            {
+                                W,
+                                "RightLowerArm"
+                            },
+                            W,
+                            {
+                                "LeftUpperLeg",
+                                "LeftLowerLeg"
+                            },
+                            {
+                                "LeftLowerLeg",
+                                "LeftFoot"
+                            },
+                            {
+                                "RightUpperLeg",
+                                "RightLowerLeg"
+                            },
+                            {
+                                "RightLowerLeg",
+                                "RightFoot"
+                            }
+                        }), T do
+                            G = {
+                                (91)(T[1])
+                            };
+                            K = G[2];
+                            k = {
+                                (91)(T[2])
+                            };
+                            k = (90)[T[1]];
+                            if K then
+                                dH = k[2];
+                            end;
+                            if K then
+                                k.From = (91)(T[1]);
+                                k.To = k[1];
+                                k.Visible = true;
+                            else
+                                k.Visible = false;
+                            end; 
+                        end;
+                        Y, J = v2(v1, Y);
+                        while Y do
+                            if J ~= w[qt[28]] then
+                                r107 = J.Character;
+                                p = r107;
+                                if p then
+                                    p = r107;
+                                    p.FindFirstChild(p, "Humanoid");
+                                end;
+                                if not r107 or p then
+                                    if w[qt[37]][J] then
+                                        h = w[qt[37]][3];
+                                        for h, B in B[1], pairs(B[J]) do
+                                            B.Remove(B); 
+                                        end;
+                                        d = w[qt[37]];
+                                        d[J] = nil;
+                                    end;
+                                end;
+                                if not w[qt[37]][J] then
+                                    w[qt[36]](J);
+                                end;
+                                p = w[qt[37]][J];
+                                local function M(arg1_47, ...)
+                                    d = r107;
+                                    Y = d.FindFirstChild(d, arg1_47);
+                                    if Y then
+                                        d = w[qt[26]];
+                                        R = d.WorldToViewportPoint(d, "Position");
+                                        return Vector2.new(R.X, R.Y), J[2];
+                                    end;
+                                    return nil, false; 
+                                end;
+                                v5 = ({
+                                    M("Head")
+                                })[2];
+                                v8 = {
+                                    M("UpperTorso")
+                                };
+                                v4 = v8[2];
+                                B = M("UpperTorso");
+                                v8 = {
+                                    M("LowerTorso")
+                                };
+                                v9 = M("LowerTorso");
+                                if v5 then
+                                    H = v8[2];
+                                end;
+                                if v5 then
+                                    d = "Head";
+                                    d.From = M("LowerTorso");
+                                    d = "Head";
+                                    d.To = M("LowerTorso");
+                                    d = "Head";
+                                    d.Visible = true;
+                                else
+                                    d = "Head";
+                                    d.Visible = false;
+                                end;
+                                if v4 then
+                                    H = v8[2];
+                                end;
+                                if v4 then
+                                    d = "UpperTorso";
+                                    d.From = M("LowerTorso");
+                                    d.To = "UpperTorso";
+                                    d = "UpperTorso";
+                                    d.Visible = true;
+                                else
+                                    d = "UpperTorso";
+                                    d.Visible = false;
+                                end;
+                            end; 
+                        end;
+                        return;
+                    else
+                        v1 = w[qt[31]].Character;
+                        if not v1 or not v1.PrimaryPart then
+                        else
+                            r108 = w[qt[37]]();
+                            if not r108 then
+                            else
+                                J = t[3];
+                                t = pcall(function(...)
+                                    d = w[qt[8]];
+                                    n = d.WaitForChild(d, "Remotes");
+                                    v1 = n.WaitForChild(n, "Get");
+                                    return v1.InvokeServer(v1, w[qt[20]].func, unpack(r105)); 
+                                end);
+                                for J, p in t, ipairs(w[qt[36]](w[qt[26]])) do
+                                    r110 = CFrame.lookAt(v1.PrimaryPart.Position, ("Character").PrimaryPart.Position);
+                                    pcall(function(...)
+                                        w[qt[34]]("melee_attack", r108, {
+                                            r109
+                                        }, r110, 0.75); 
+                                    end); 
+                                end;
+                            end;
+                        end;
+                    end; 
+                end; 
+            end;
+            qt[39] = qt[38](qt[40]);
+            qt[45] = 11461611099353;
+            qt[38] = "Toggle";
+            qt[43] = false;
+            qt[54] = 28811113608296;
+            qt[38] = ZH[qt[38]];
+            qt[45] = function(arg1_48, ...)
+                w[qt[27]] = arg1_48; 
+            end;
+            qt[39] = {
+                ["Title"] = "Kill Aura",
+                ["Default"] = qt[43],
+                ["Callback"] = qt[45]
+            };
+            qt[38] = qt[38](ZH, qt[39]);
+            qt[38] = "Section";
+            qt[38] = ZH[qt[38]];
+            qt[39] = {
+                ["Title"] = "Anti"
+            };
+            qt[38] = qt[38](ZH, qt[39]);
+            qt[49] = "getgenv";
+            qt[48] = Env[qt[49]];
+            qt[49] = qt[48]();
+            qt[38] = "Toggle";
+            qt[47] = qt[49].Sky;
+            qt[48] = true;
+            qt[45] = qt[47] or qt[48];
+            qt[38] = ZH[qt[38]];
+            qt[47] = function(arg1_49, ...)
+                n = getgenv();
+                n.Sky = arg1_49; 
+            end;
+            qt[39] = {
+                ["Title"] = "Anti Aim",
+                ["Desc"] = "only works when you run",
+                ["Default"] = qt[45],
+                ["Callback"] = qt[47]
+            };
+            qt[38] = qt[38](ZH, qt[39]);
+            qt[39] = "getgenv";
+            qt[38] = Env[qt[39]];
+            qt[39] = qt[38]();
+            qt[40] = false;
+            qt[39][qt[38]] = qt[40];
+            qt[39] = "getgenv";
+            qt[38] = Env[qt[39]];
+            qt[39] = qt[38]();
+            qt[40] = 1200;
+            qt[39][qt[38]] = qt[40];
+            qt[40] = "game";
+            qt[39] = Env[qt[40]];
+            qt[40] = "GetService";
+            qt[40] = qt[39][qt[40]];
+            qt[40] = qt[40](qt[39], "RunService");
+            qt[38] = qt[40].heartbeat;
+            qt[39] = "Connect";
+            qt[40] = function(...)
+                if getgenv().Sky ~= false then
+                    d = game.Players.LocalPlayer.Character.HumanoidRootPart;
+                    d.Velocity = Vector3.new(0, getgenv().SkyAmount, 0);
+                    n = game;
+                    d = n.GetService(n, "RunService").RenderStepped;
+                    d.Wait(d);
+                    d = game.Players.LocalPlayer.Character.HumanoidRootPart;
+                    d.Velocity = game.Players.LocalPlayer.Character.HumanoidRootPart.Velocity;
+                end; 
+            end;
+            qt[39] = qt[38][qt[39]];
+            qt[39] = qt[39](qt[38], qt[40]);
+            qt[38] = false;
+            qt[39] = 25;
+            w[qt[39]] = qt[38];
+            qt[38] = "Toggle";
+            qt[51] = 26;
+            qt[46] = 31671144675740;
+            qt[44] = false;
+            qt[38] = ZH[qt[38]];
+            qt[46] = function(arg1_50, ...)
+                v1 = arg1_50;
+                w[qt[39]] = v1;
+                if not v1 then
+                    stopAntiKill();
+                end; 
+            end;
+            qt[50] = 27;
+            qt[40] = {
+                ["Title"] = "Anti-Kill",
+                ["Default"] = qt[44],
+                ["Callback"] = qt[46]
+            };
+            qt[52] = 28;
+            qt[38] = qt[38](ZH, qt[40]);
+            qt[40] = "game";
+            qt[49] = 29;
+            qt[38] = Env[qt[40]];
+            qt[40] = "GetService";
+            qt[40] = qt[38][qt[40]];
+            qt[40] = qt[40](qt[38], "RunService");
+            qt[38] = 30;
+            qt[41] = "game";
+            w[qt[38]] = qt[40];
+            qt[40] = Env[qt[41]];
+            qt[41] = "GetService";
+            qt[41] = qt[40][qt[41]];
+            qt[41] = qt[41](qt[40], "Players");
+            qt[40] = 31;
+            w[qt[40]] = qt[41];
+            qt[42] = w[qt[40]];
+            qt[53] = 32;
+            qt[41] = qt[42].LocalPlayer;
+            qt[42] = 33;
+            qt[48] = 34;
+            qt[44] = 35;
+            qt[45] = 36;
+            w[qt[42]] = qt[41];
+            qt[46] = 37;
+            qt[41] = 16;
+            qt[43] = 38;
+            qt[47] = 39;
+            w[qt[43]] = qt[41];
+            qt[41] = 30;
+            w[qt[44]] = qt[41];
+            qt[41] = 70;
+            w[qt[45]] = qt[41];
+            qt[41] = 10;
+            w[qt[46]] = qt[41];
+            qt[54] = function(...)
+                d = qt[17];
+                return w[qt[42]] and w[qt[42]].Character or nil; 
+            end;
+            qt[41] = 50;
+            w[qt[47]] = qt[41];
+            qt[41] = true;
+            w[qt[48]] = qt[41];
+            qt[41] = false;
+            w[qt[49]] = qt[41];
+            qt[41] = nil;
+            w[qt[50]] = qt[41];
+            qt[41] = nil;
+            w[qt[51]] = qt[41];
+            qt[41] = nil;
+            w[qt[52]] = qt[41];
+            qt[41] = 0;
+            w[qt[53]] = qt[41];
+            qt[41] = 40;
+            qt[55] = function(...)
+                d = w[qt[41]];
+                v1 = d();
+                if v1 then
+                    Y = v1.FindFirstChild(v1, "HumanoidRootPart");
+                end;
+                d = d;
+                return v1 or nil; 
+            end;
+            w[qt[41]] = qt[54];
+            qt[54] = 41;
+            qt[56] = function(arg1_51, ...)
+                v1 = arg1_51;
+                Y = w[qt[54]]();
+                if Y then
+                    Y.CFrame = CFrame.new(v1, v1 + ("CFrame").LookVector);
+                end; 
+            end;
+            w[qt[54]] = qt[55];
+            qt[55] = 42;
+            w[qt[55]] = qt[56];
+            qt[56] = function(...)
+                v1 = w[qt[54]]();
+                if not v1 or w[qt[49]] then
+                    return;
+                end;
+                w[qt[49]] = true;
+                w[qt[53]] = 0;
+                w[qt[52]] = v1.Position.Y;
+                w[qt[51]] = Vector3.new(v1.Position.X, v1.Position.Y - w[qt[45]], v1.Position.Z);
+                w[qt[55]](w[qt[51]]);
+                v2 = w[qt[38]].RenderStepped;
+                w[qt[50]] = v2.Connect(v2, function(arg1_52, ...)
+                    if not w[qt[49]] then
+                        return;
+                    end;
+                    Y = w[qt[54]]();
+                    if not Y then
+                        return;
+                    end;
+                    w[qt[53]] = w[qt[53]] + arg1_52 * w[qt[47]];
+                    Y.CFrame = CFrame.lookAt(Vector3.new(w[qt[51]].X + math.cos(w[qt[53]]) * w[qt[46]], w[qt[51]].Y, w[qt[51]].Z + math.sin(w[qt[53]]) * w[qt[46]]), w[qt[51]]); 
+                end);
+                print(string.format("[AntiKill] Activated: Depth=%d, Radius=%d, Speed=%.1f", w[qt[45]], w[qt[46]], w[qt[47]])); 
+            end;
+            Env[qt[57]] = qt[56];
+            qt[56] = function(...)
+                d = w[qt[50]];
+                if d then
+                    d = w[qt[50]];
+                    d.Disconnect(d);
+                    w[qt[50]] = nil;
+                end;
+                if w[qt[49]] then
+                    w[qt[49]] = false;
+                    print("[AntiKill] Stopped (health ≥ " .. tostring(w[qt[44]]) .. ")");
+                end;
+                d = d;
+                if w[qt[48]] and w[qt[52]] then
+                    Y = w[qt[54]]();
+                    if Y then
+                        w[qt[55]](Vector3.new(("Position").X, w[qt[52]] + 3, ("Position").Z));
+                        print("[AntiKill] Returned to surface.");
+                    end;
+                end;
+                w[qt[51]] = nil;
+                w[qt[52]] = nil; 
+            end;
+            qt[57] = "stopAntiKill";
+            Env[qt[57]] = qt[56];
+            qt[56] = 43;
+            qt[57] = function(...)
+                if w[qt[50]] then
+                    d = w[qt[50]];
+                    d.Disconnect(d);
+                    w[qt[50]] = nil;
+                end;
+                w[qt[49]] = false;
+                w[qt[51]] = nil;
+                w[qt[52]] = nil;
+                w[qt[53]] = 0;
+                print("[AntiKill] Reset on respawn"); 
+            end;
+            qt[58] = function(arg1_53, ...)
+                v1 = arg1_53;
+                Y = v1.FindFirstChildOfClass(v1, "Humanoid");
+                if not Y then
+                    return;
+                end;
+                d = Y.Died;
+                d.Connect(d, function(...)
+                    w[qt[56]](); 
+                end);
+                d = Y.HealthChanged;
+                d.Connect(d, function(arg1_54, ...)
+                    if not w[qt[39]] then
+                        return;
+                    end;
+                    if arg1_54 <= w[qt[43]] and not w[qt[49]] then
+                        startAntiKill();
+                    else
+                        if arg1_54 >= w[qt[44]] and w[qt[49]] then
+                            stopAntiKill();
+                        end;
+                        return;
+                    end; 
+                end); 
+            end;
+            w[qt[56]] = qt[57];
+            qt[57] = 44;
+            w[qt[57]] = qt[58];
+            qt[59] = w[qt[42]];
+            qt[60] = "Character";
+            qt[58] = qt[59].Character;
+            if qt[58] then
+                qt[58] = w[qt[57]];
+                qt[61] = w[qt[42]];
+                qt[60] = qt[61].Character;
+                qt[59] = qt[58](qt[60]);
+            end;
+            qt[86] = "workspace";
+            qt[85] = Env[qt[86]];
+            qt[86] = "FindFirstChild";
+            qt[86] = qt[85][qt[86]];
+            qt[86] = qt[86](qt[85], "Items");
+            qt[59] = w[qt[42]];
+            qt[60] = "CharacterAdded";
+            qt[58] = qt[59].CharacterAdded;
+            qt[59] = "Connect";
+            qt[60] = function(arg1_55, ...)
+                w[qt[56]]();
+                wait(0.5);
+                w[qt[57]](arg1_55); 
+            end;
+            qt[59] = qt[58][qt[59]];
+            qt[59] = qt[59](qt[58], qt[60]);
+            qt[58] = false;
+            qt[59] = 63;
+            w[qt[59]] = qt[58];
+            qt[58] = function(...)
+                pcall(function(...)
+                    d = game;
+                    r111 = d.GetService(d, "ReplicatedStorage");
+                    d = game;
+                    local function r112(...)
+                        v2 = getgc;
+                        Y = v2[3];
+                        v2 = v2[1];
+                        for Y, J in v2, ipairs(v2(true)) do
+                            if typeof(J) == "table" and (rawget(J, "event") and rawget(J, "func")) then
+                                return J;
+                            end; 
+                        end;
+                        return nil; 
+                    end;
+                    local function r114(arg1_56, ...)
+                        if not r113 then
+                            return;
+                        end;
+                        d = r113;
+                        R = r113;
+                        d.event = (r113.event or 0) + 1;
+                        n = r111;
+                        Y = n.WaitForChild(n, "Remotes");
+                        Y = Y.WaitForChild(Y, "Send");
+                        Y.FireServer(Y, r113.event, arg1_56); 
+                    end;
+                    task.spawn(function(...)
+                        while true do
+                            if w[qt[59]] then
+                                if not r113 then
+                                    r113 = r112();
+                                end;
+                                if r113 then
+                                    r114("end_ragdoll_early");
+                                    task.wait(.3);
+                                    r114("clear_ragdoll");
+                                    task.wait(.3);
+                                else
+                                    task.wait(1);
+                                end;
+                            else
+                                task.wait(0.5);
+                            end; 
+                        end; 
+                    end);
+                    d = d.GetService(d, "Players").LocalPlayer.CharacterAdded;
+                    d.Connect(d, function(...)
+                        task.wait(1);
+                        r113 = r112(); 
+                    end);
+                    d = game.Loaded;
+                    d.Connect(d, function(...)
+                        task.wait(1);
+                        r113 = r112(); 
+                    end); 
+                end); 
+            end;
+            qt[60] = qt[58]();
+            qt[70] = "\x00\xe1\x03\xf3X\x1d\xfcP";
+            qt[67] = 8907301703731;
+            qt[60] = "Toggle";
+            qt[65] = false;
+            qt[69] = 30191937861355;
+            qt[67] = function(arg1_57, ...)
+                w[qt[59]] = arg1_57; 
+            end;
+            qt[61] = {
+                ["Title"] = "Anti Ragdoll",
+                ["Default"] = qt[65],
+                ["Callback"] = qt[67]
+            };
+            qt[60] = ZH[qt[60]];
+            qt[60] = qt[60](ZH, qt[61]);
+            qt[60] = "Section";
+            qt[60] = ZH[qt[60]];
+            qt[61] = {
+                ["Title"] = "Misc"
+            };
+            qt[60] = qt[60](ZH, qt[61]);
+            qt[61] = 64;
+            qt[62] = 65;
+            qt[60] = false;
+            qt[71] = "Toggle";
+            qt[68] = 66;
+            qt[65] = nil;
+            qt[66] = 67;
+            w[qt[61]] = qt[60];
+            qt[60] = 300;
+            w[qt[62]] = qt[60];
+            qt[64] = nil;
+            qt[60] = nil;
+            qt[63] = 68;
+            w[qt[63]] = qt[60];
+            qt[60] = nil;
+            w[qt[66]] = qt[60];
+            qt[60] = 69;
+            w[qt[60]] = qt[64];
+            qt[67] = 70;
+            qt[64] = 71;
+            w[qt[64]] = qt[65];
+            qt[65] = nil;
+            qt[69] = function(...)
+                if w[qt[61]] then
+                    return;
+                end;
+                v1 = true;
+                w[qt[61]] = true;
+                v3 = 6702154648624;
+                Y = w[qt[42]].Character;
+                if Y then
+                    d = d;
+                    r115 = Y.WaitForChild(Y, "Humanoid");
+                    r116 = Y.WaitForChild(Y, "HumanoidRootPart");
+                    w[qt[66]] = r24.CameraType;
+                    w[qt[60]] = r24.CameraSubject;
+                    w[qt[64]] = r24.CFrame;
+                    oldPlatformStand = r115.PlatformStand;
+                    v3 = r115;
+                    v3.PlatformStand = true;
+                    v3 = r116;
+                    v3.Anchored = true;
+                    v3 = r116;
+                    v3.CFrame = CFrame.new(r116.Position.X, r116.Position.Y + w[qt[68]], r116.Position.Z);
+                    v3 = r24;
+                    v3.CameraType = Enum.CameraType.Scriptable;
+                    w[qt[63]] = CFrame.new(r116.Position + Vector3.new(0, w[qt[68]], 0));
+                    v3 = r104;
+                    v3.MouseBehavior = Enum.MouseBehavior.LockCenter;
+                    v3 = r104;
+                    v3.MouseIconEnabled = false;
+                    v3 = w[qt[38]].RenderStepped;
+                    w[qt[67]] = v3.Connect(v3, function(arg1_58, ...)
+                        d = r104;
+                        v1 = arg1_58;
+                        Y = d.GetMouseDelta(d);
+                        if Y.X ~= 0 or Y.Y ~= 0 then
+                            w[qt[63]] = w[qt[63]] * CFrame.Angles(-math.rad("Y" * .32), -math.rad("X" * .32), 0);
+                        end;
+                        v2 = r115.MoveDirection;
+                        n = v2.Magnitude > 0;
+                        if n then
+                            n = w[qt[63]];
+                            w[qt[63]] = n.Lerp(n, w[qt[63]] + v2.Unit * w[qt[62]] * v1, 0.5);
+                        end;
+                        R = r115;
+                        if R.GetState(R) == Enum.HumanoidStateType.Jumping then
+                            w[qt[63]] = w[qt[63]] + Vector3.new(0, 110 * v1, 0);
+                        else
+                            t = r115;
+                            if t.GetState(t) == Enum.HumanoidStateType.Seated then
+                                w[qt[63]] = w[qt[63]] + Vector3.new(0, -110 * arg1_58, 0);
+                            end;
+                            t = r24;
+                            t.CFrame = w[qt[63]];
+                            t = r116;
+                            A = r24.CFrame;
+                            t.CFrame = CFrame.new(r116.Position.X, r116.Position.Y, r116.Position.Z) * CFrame.Angles(0, select(2, A.ToEulerAnglesYXZ(A)), 0);
+                            return;
+                        end; 
+                    end);
+                    return;
+                else
+                    Y = w[qt[42]].CharacterAdded;
+                    n = Y.Wait(Y);
+                end; 
+            end;
+            w[qt[67]] = qt[65];
+            qt[65] = 1;
+            qt[70] = function(...)
+                if not w[qt[61]] then
+                    return;
+                end;
+                w[qt[61]] = false;
+                n = w[qt[67]];
+                if n then
+                    n = w[qt[67]];
+                    n.Disconnect(n);
+                end;
+                n = r104;
+                n.MouseBehavior = Enum.MouseBehavior.Default;
+                n = r104;
+                n.MouseIconEnabled = true;
+                v1 = w[qt[42]].Character;
+                if v1 then
+                    v2 = v1.FindFirstChild(v1, "HumanoidRootPart");
+                    if v1.FindFirstChild(v1, "Humanoid") then
+                        J = false;
+                        Y.PlatformStand = oldPlatformStand or false;
+                    end;
+                    if v2 then
+                        v2.Anchored = false;
+                    end;
+                end;
+                n = r24;
+                n.CameraType = w[qt[66]] or Enum.CameraType.Custom;
+                if w[qt[60]] then
+                    n = r24;
+                    n.CameraSubject = w[qt[60]];
+                end;
+                n = r24;
+                n.CFrame = w[qt[64]] or r24.CFrame;
+                d = false; 
+            end;
+            w[qt[68]] = qt[65];
+            qt[65] = 72;
+            w[qt[65]] = qt[69];
+            qt[69] = 73;
+            w[qt[69]] = qt[70];
+            qt[70] = function(...)
+                if w[qt[61]] then
+                    w[qt[69]]();
+                else
+                    w[qt[65]]();
+                end; 
+            end;
+            qt[71] = ZH[qt[71]];
+            qt[78] = 3994421348164;
+            qt[75] = "Default";
+            qt[76] = false;
+            qt[78] = function(arg1_59, ...)
+                if arg1_59 then
+                    w[qt[65]]();
+                else
+                    w[qt[69]]();
+                end; 
+            end;
+            qt[72] = {
+                ["Title"] = "Freecam",
+                ["Default"] = qt[76],
+                ["Callback"] = qt[78]
+            };
+            qt[71] = qt[71](ZH, qt[72]);
+            qt[72] = "game";
+            qt[71] = Env[qt[72]];
+            qt[72] = "GetService";
+            qt[72] = qt[71][qt[72]];
+            qt[72] = qt[72](qt[71], "Workspace");
+            qt[71] = function(arg1_60, ...)
+                v1 = arg1_60;
+                J = v1.GetDescendants;
+                R = {
+                    J(v1)
+                };
+                Y = J[2];
+                R = J[1];
+                for v2, t in pairs(Q(R)) do
+                    J = v2;
+                    M = "Part";
+                    if t.IsA(t, M) or t.IsA(t, "Model") then
+                        p = t.Name;
+                        M = p.lower(p);
+                        if M.match(M, "door") or M.match(M, "gate") then
+                            t.Destroy(t);
+                        end;
+                    end; 
+                end; 
+            end;
+            qt[73] = qt[71](qt[72]);
+            qt[73] = qt[72].DescendantAdded;
+            qt[74] = "Connect";
+            qt[75] = function(arg1_61, ...)
+                v1 = arg1_61;
+                v2 = "Part";
+                if v1.IsA(v1, v2) or v1.IsA(v1, "Model") then
+                    Y = v1.Name;
+                    v2 = Y.lower(Y);
+                    if v2.match(v2, "door") or v2.match(v2, "gate") then
+                        v1.Destroy(v1);
+                    end;
+                end; 
+            end;
+            qt[74] = qt[73][qt[74]];
+            qt[74] = qt[74](qt[73], qt[75]);
+            qt[77] = 74;
+            qt[75] = nil;
+            qt[73] = false;
+            qt[74] = 75;
+            w[qt[74]] = qt[73];
+            qt[76] = 76;
+            w[qt[76]] = qt[75];
+            qt[75] = 0;
+            w[qt[77]] = qt[75];
+            qt[78] = w[qt[38]];
+            qt[79] = "RenderStepped";
+            qt[75] = qt[78].RenderStepped;
+            qt[79] = function(...)
+                if not w[qt[74]] then
+                    return;
+                end;
+                v1 = w[qt[42]].Character;
+                if not v1 then
+                    return;
+                end;
+                Y = v1.FindFirstChild(v1, "HumanoidRootPart");
+                if not Y or not v1.FindFirstChild(v1, "Humanoid") then
+                    return;
+                end;
+                if not w[qt[76]] then
+                    w[qt[76]] = ("Position").Y;
+                end;
+                R = Y.Position;
+                t = Vector3.new(R.X, w[qt[76]] - math.abs(w[qt[77]]), R.Z);
+                Y.CFrame = CFrame.new(t, t + Y.CFrame.LookVector);
+                Y.Velocity = Vector3.new(Y.Velocity.X, 0, Y.Velocity.Z); 
+            end;
+            qt[78] = "Connect";
+            qt[78] = qt[75][qt[78]];
+            qt[78] = qt[78](qt[75], qt[79]);
+            qt[84] = 29796008605234;
+            qt[75] = "Toggle";
+            qt[82] = true;
+            qt[75] = ZH[qt[75]];
+            qt[84] = function(arg1_62, ...)
+                v1 = arg1_62;
+                d = arg1_62;
+                w[qt[74]] = d;
+                Y = w[qt[42]].Character;
+                if Y then
+                    n = Y.FindFirstChild(Y, "HumanoidRootPart");
+                end;
+                d = d;
+                if v1 then
+                    if v2 then
+                        w[qt[76]] = v2.Position.Y;
+                        w[qt[77]] = -8;
+                        v2.CFrame = CFrame.new(v2.Position.X, w[qt[76]] + w[qt[77]], v2.Position.Z);
+                    end;
+                else
+                    w[qt[76]] = nil;
+                end; 
+            end;
+            qt[78] = {
+                ["Title"] = "Snap",
+                ["Default"] = qt[82],
+                ["Callback"] = qt[84]
+            };
+            qt[75] = qt[75](ZH, qt[78]);
+            qt[78] = 77;
+            qt[75] = false;
+            qt[79] = 78;
+            w[qt[78]] = qt[75];
+            qt[75] = {};
+            w[qt[79]] = qt[75];
+            qt[75] = "Toggle";
+            qt[75] = aH[qt[75]];
+            qt[86] = 9980512031271;
+            qt[84] = false;
+            qt[86] = function(arg1_63, ...)
+                v1 = arg1_63;
+                w[qt[78]] = v1;
+                if not v1 then
+                    R = t[3];
+                    for R, t in t[1], pairs(w[qt[79]]) do
+                        J = R;
+                        p = h[2];
+                        v3 = h[1];
+                        for M, v5 in pairs(t) do
+                            v5.Remove(v5); 
+                        end; 
+                    end;
+                    w[qt[79]] = {};
+                end; 
+            end;
+            qt[80] = {
+                ["Title"] = "Skeleton ESP",
+                ["Default"] = qt[84],
+                ["Callback"] = qt[86]
+            };
+            qt[75] = qt[75](aH, qt[80]);
+            qt[80] = function(arg1_64, ...)
+                t = "LeftHand";
+                R = t[2];
+                J = t[3];
+                t = "ipairs";
+                for J, p in ipairs({
+                    "Head",
+                    "UpperTorso",
+                    "LowerTorso",
+                    "LeftUpperArm",
+                    "LeftLowerArm",
+                    t,
+                    "RightUpperArm",
+                    "RightLowerArm",
+                    "RightHand",
+                    "LeftUpperLeg",
+                    "LeftLowerLeg",
+                    "LeftFoot",
+                    "RightUpperLeg",
+                    "RightLowerLeg",
+                    "RightFoot"
+                }) do
+                    v3 = J;
+                    M = Drawing.new("Line");
+                    M.Color = Color3.new(1, 0, 0);
+                    M.Thickness = 2;
+                    M.Visible = false;
+                    v2[p] = M; 
+                end;
+                d = w[qt[79]];
+                d[arg1_64] = {}; 
+            end;
+            w[qt[75]] = qt[80];
+            qt[81] = w[qt[40]];
+            qt[82] = "PlayerRemoving";
+            qt[80] = qt[81].PlayerRemoving;
+            qt[81] = "Connect";
+            qt[82] = function(arg1_65, ...)
+                v1 = arg1_65;
+                if w[qt[79]][v1] then
+                    J = w[qt[79]];
+                    R = J[v1];
+                    v2 = J[3];
+                    R = J[1];
+                    for v2, t in R, pairs(R) do
+                        J = v2;
+                        t.Remove(t); 
+                    end;
+                    d = w[qt[79]];
+                    d[v1] = nil;
+                end; 
+            end;
+            qt[81] = qt[80][qt[81]];
+            qt[81] = qt[81](qt[80], qt[82]);
+            qt[81] = w[qt[38]];
+            qt[82] = "RenderStepped";
+            qt[80] = qt[81].RenderStepped;
+            qt[82] = function(...)
+                if not w[qt[78]] then
+                    return;
+                end;
+                v2 = w[qt[40]];
+                Y = v2[3];
+                v1 = v2[2];
+                v2 = "ipairs";
+                for Y, J in ipairs(v2.GetPlayers(v2)) do
+                    if J ~= w[qt[28]] then
+                        r107 = J.Character;
+                        p = r107;
+                        if p then
+                            p = r107;
+                            p.FindFirstChild(p, "Humanoid");
+                        end;
+                        if 91 then
+                            if not r107 or p then
+                                if w[qt[37]][J] then
+                                    h = w[qt[37]][3];
+                                    h, B = B[1](M, h);
+                                    while h do
+                                        B.Remove(B); 
+                                    end;
+                                    d = w[qt[37]];
+                                    d[J] = nil;
+                                end;
+                            end;
+                            if not w[qt[37]][J] then
+                                w[qt[36]](J);
+                            end;
+                            p = w[qt[37]][J];
+                            local function M(arg1_47, ...)
+                                d = r107;
+                                Y = d.FindFirstChild(d, arg1_47);
+                                if Y then
+                                    d = w[qt[26]];
+                                    R = d.WorldToViewportPoint(d, "Position");
+                                    return Vector2.new(R.X, R.Y), J[2];
+                                end;
+                                return nil, false; 
+                            end;
+                            v5 = ({
+                                M("Head")
+                            })[2];
+                            v8 = {
+                                M("UpperTorso")
+                            };
+                            v4 = v8[2];
+                            B = M("UpperTorso");
+                            v8 = {
+                                M("LowerTorso")
+                            };
+                            v9 = M("LowerTorso");
+                            if v5 then
+                                H = v8[2];
+                            end;
+                            if v5 then
+                                d = "Head";
+                                d.From = M("LowerTorso");
+                                d = "Head";
+                                d.To = M("LowerTorso");
+                                d = "Head";
+                                d.Visible = true;
+                            else
+                                d = "Head";
+                                d.Visible = false;
+                            end;
+                            if v4 then
+                                H = v8[2];
+                            end;
+                            if v4 then
+                                d = "UpperTorso";
+                                d.From = M("LowerTorso");
+                                d.To = "UpperTorso";
+                                d = "UpperTorso";
+                                d.Visible = true;
+                            else
+                                d = "UpperTorso";
+                                d.Visible = false;
+                            end;
+                            W = "RightUpperArm";
+                            T = "RightLowerArm";
+                            K = "RightHand";
+                            I = W[2];
+                            H = W[1];
+                            v8, T = H(I, v8);
+                            while v8 do
+                                G = {
+                                    (91)(T[1])
+                                };
+                                K = G[2];
+                                k = {
+                                    (91)(T[2])
+                                };
+                                k = (90)[T[1]];
+                                if K then
+                                    dH = k[2];
+                                end;
+                                if K then
+                                    k.From = (91)(T[1]);
+                                    k.To = k[1];
+                                    k.Visible = true;
+                                else
+                                    k.Visible = false;
+                                end; 
+                            end;
+                        else
+                            p = v3 and v3.Health <= 0;
+                            d = Env[n];
+                        end;
+                    end; 
+                end; 
+            end;
+            qt[81] = "Connect";
+            qt[81] = qt[80][qt[81]];
+            qt[81] = qt[81](qt[80], qt[82]);
+            qt[80] = false;
+            qt[81] = 80;
+            qt[83] = 81;
+            w[qt[81]] = qt[80];
+            qt[80] = 1500;
+            qt[84] = d;
+            qt[86] = "workspace";
+            qt[82] = 82;
+            w[qt[82]] = qt[80];
+            qt[80] = {};
+            w[qt[83]] = qt[80];
+            qt[85] = Env[qt[86]];
+            qt[86] = "FindFirstChild";
+            qt[86] = qt[85][qt[86]];
+            qt[86] = qt[86](qt[85], "DroppedItems");
+            qt[80] = qt[86] or qt[80];
+            d = qt[84];
+            qt[84] = 46;
+            w[qt[84]] = qt[80];
+            qt[86] = "Title";
+            qt[91] = 16347568397756;
+            qt[80] = "Toggle";
+            qt[89] = false;
+            qt[80] = aH[qt[80]];
+            qt[91] = function(arg1_66, ...)
+                v1 = arg1_66;
+                w[qt[81]] = v1;
+                if not v1 then
+                    R = t[3];
+                    v2 = t[2];
+                    for R, t in pairs(w[qt[83]]) do
+                        J = R;
+                        n = t.name;
+                        if n then
+                            n = t.name;
+                            n.Remove(n);
+                        end;
+                        v5 = "box";
+                        M = v5[3];
+                        p = v5[2];
+                        for M, v5 in pairs(t[v5]) do
+                            h = M;
+                            v5.Remove(v5); 
+                        end; 
+                    end;
+                    w[qt[83]] = {};
+                end; 
+            end;
+            qt[85] = {
+                ["Title"] = "Item ESP",
+                ["Default"] = qt[89],
+                ["Callback"] = qt[91]
+            };
+            qt[80] = qt[80](aH, qt[85]);
+            qt[86] = function(arg1_67, ...)
+                v1 = arg1_67;
+                if w[qt[83]][v1] then
+                    d = w[qt[83]][v1].name;
+                    if d then
+                        d = w[qt[83]][arg1_67].name;
+                        d.Remove(d);
+                    end;
+                    J = w[qt[83]][v1];
+                    R = J.box;
+                    v2 = J[3];
+                    Y = J[2];
+                    for v2, t in pairs("pairs") do
+                        J = v2;
+                        t.Remove(t); 
+                    end;
+                    d = w[qt[83]];
+                    d[v1] = nil;
+                end; 
+            end;
+            qt[80] = 47;
+            qt[85] = function(arg1_68, ...)
+                v1 = arg1_68;
+                if w[qt[83]][v1] then
+                    return;
+                end;
+                Y.Size = 14;
+                Y.Center = true;
+                Y.Outline = true;
+                Y.Color = Color3.fromRGB(255, 255, 0);
+                Y.Visible = false;
+                for R = 1, 12 do
+                    M = Drawing.new("Line");
+                    M.Thickness = 1;
+                    M.Color = Color3.fromRGB(255, 255, 0);
+                    M.Visible = false;
+                    v2[R] = M; 
+                end;
+                d = w[qt[83]];
+                d[v1] = {
+                    ["name"] = Drawing.new("Text"),
+                    ["box"] = {}
+                }; 
+            end;
+            w[qt[80]] = qt[85];
+            qt[85] = 48;
+            w[qt[85]] = qt[86];
+            qt[87] = w[qt[38]];
+            qt[88] = "RenderStepped";
+            qt[86] = qt[87].RenderStepped;
+            qt[87] = "Connect";
+            qt[87] = qt[86][qt[87]];
+            qt[88] = function(...)
+                if not w[qt[81]] or not w[qt[84]] then
+                    return;
+                end;
+                v1 = workspace.CurrentCamera;
+                v2 = game.Players.LocalPlayer.Character;
+                if not v2 or not v2.FindFirstChild(v2, "HumanoidRootPart") then
+                    return;
+                end;
+                v3 = w[qt[84]];
+                J = v3[2];
+                t = v3[3];
+                for t, M in ipairs(v3.GetChildren(v3)) do
+                    p = t;
+                    v4 = M.IsA(M, "BasePart");
+                    if v4 then
+                        v5 = M;
+                    end;
+                    d = Env[n];
+                    h = v4 or M.FindFirstChildWhichIsA(M, "BasePart");
+                    if not h then
+                    end;
+                    if not w[qt[83]][M] then
+                        w[qt[80]](M);
+                    end;
+                    v5 = w[qt[83]][M];
+                    B = v5.name;
+                    v4 = v5.box;
+                    v9 = "CFrame";
+                    v7 = "Size";
+                    for T = -1, 1, 2 do
+                        W = T;
+                        for k = -1, 1, 2 do
+                            for gH = -1, 1, 2 do
+                                table.insert(d, ("CFrame" * CFrame.new(v7.X / 2 * T, v7.Y / 2 * k, v7.Z / 2 * gH)).Position); 
+                            end; 
+                        end; 
+                    end;
+                    H = {};
+                    d = ipairs;
+                    K = (2)[3];
+                    T = (2)[2];
+                    for K, G in d({}) do
+                        k = v1.WorldToViewportPoint(v1, G);
+                        H[K] = Vector2.new(k.X, k.Y);
+                        if k[2] then
+                            I = true;
+                        end; 
+                    end;
+                    Z = 34468453760690;
+                    if false then
+                        W = (v2.HumanoidRootPart.Position - h[r15[r16("R\xcb@\x93\xa7a-\x90", Z)]]).Magnitude <= w[qt[82]];
+                    end;
+                    d = d;
+                    if false then
+                        B.Text = M.Name;
+                        W = v1.WorldToViewportPoint(v1, "Position");
+                        B.Position = Vector2.new(W.X, W.Y - 20);
+                        s = s[2];
+                        B.Visible = s;
+                        Z = 2;
+                        Z = {
+                            3,
+                            4
+                        };
+                        C = (2)[2];
+                        G = (2)[1];
+                        for k, dH in ipairs({
+                            {
+                                1,
+                                2
+                            },
+                            {
+                                1,
+                                3
+                            },
+                            {
+                                1,
+                                5
+                            },
+                            {
+                                2,
+                                4
+                            },
+                            2,
+                            Z,
+                            {
+                                3,
+                                7
+                            },
+                            {
+                                4,
+                                8
+                            },
+                            {
+                                5,
+                                6
+                            },
+                            {
+                                5,
+                                7
+                            },
+                            {
+                                6,
+                                8
+                            },
+                            {
+                                7,
+                                8
+                            }
+                        }), Z do
+                            Z = H[dH[1]];
+                            r = H[dH[2]];
+                            if Z then
+                                D = H[dH[2]];
+                            end;
+                            d = T;
+                            if Z then
+                                D = v4[k];
+                                E = Z;
+                                D.From = E;
+                                D = v4[k];
+                                E = r;
+                                D.To = E;
+                                D = v4[k];
+                                D.Visible = false;
+                            else
+                                D = v5.box[k];
+                                D.Visible = false;
+                            end; 
+                        end;
+                    else
+                        B.Visible = false;
+                        s = ("\x16\xfa\xee\xe7q\x9d+")[3];
+                        for s, G in ("\x16\xfa\xee\xe7q\x9d+")[1], pairs(v5.box) do
+                            W = s;
+                            G.Visible = false; 
+                        end;
+                    end; 
+                end;
+                M = w[qt[83]];
+                t = h[1];
+                v3 = h[2];
+                for p, M in pairs(M) do
+                    d = Env[n];
+                    if not p or (not "Parent" or "Parent" ~= w[qt[84]]) then
+                        w[qt[85]](p);
+                    end; 
+                end; 
+            end;
+            qt[87] = qt[87](qt[86], qt[88]);
+            qt[87] = "game";
+            qt[86] = Env[qt[87]];
+            qt[87] = "GetService";
+            qt[87] = qt[86][qt[87]];
+            qt[87] = qt[87](qt[86], "Players");
+            qt[88] = "game";
+            qt[86] = Env[qt[88]];
+            qt[88] = "GetService";
+            qt[88] = qt[86][qt[88]];
+            qt[88] = qt[88](qt[86], "RunService");
+            qt[89] = "game";
+            qt[86] = Env[qt[89]];
+            qt[89] = "GetService";
+            qt[89] = qt[86][qt[89]];
+            qt[89] = qt[89](qt[86], "ReplicatedStorage");
+            qt[90] = "game";
+            qt[86] = 49;
+            w[qt[86]] = qt[89];
+            qt[89] = Env[qt[90]];
+            qt[90] = "GetService";
+            qt[90] = qt[89][qt[90]];
+            qt[90] = qt[90](qt[89], "ContentProvider");
+            qt[97] = function(arg1_69, ...)
+                v1 = arg1_69;
+                Y = v1.Character;
+                if Y then
+                    return n, n.WaitForChild(n, "HumanoidRootPart", 5);
+                else
+                    Y = v1.CharacterAdded;
+                    n = Y.Wait(Y);
+                end; 
+            end;
+            qt[89] = 50;
+            w[qt[89]] = qt[90];
+            qt[90] = qt[87].LocalPlayer;
+            qt[91] = 51;
+            w[qt[91]] = qt[90];
+            qt[90] = false;
+            qt[92] = 52;
+            qt[96] = 53;
+            w[qt[92]] = qt[90];
+            qt[94] = 54;
+            qt[90] = {};
+            qt[93] = 55;
+            w[qt[93]] = qt[90];
+            qt[95] = 56;
+            qt[90] = {};
+            w[qt[94]] = qt[90];
+            qt[90] = {};
+            w[qt[95]] = qt[90];
+            qt[90] = {};
+            w[qt[96]] = qt[90];
+            qt[90] = 57;
+            w[qt[90]] = qt[97];
+            qt[104] = 20653153510801;
+            qt[97] = "Toggle";
+            qt[102] = false;
+            qt[97] = aH[qt[97]];
+            qt[104] = function(arg1_70, ...)
+                w[qt[92]] = arg1_70;
+                R = t[3];
+                for R, t in t[1], pairs(w[qt[93]]) do
+                    J = R;
+                    if t then
+                        t.Enabled = arg1_70;
+                    end; 
+                end; 
+            end;
+            qt[98] = {
+                ["Title"] = "weapon esp",
+                ["Default"] = qt[102],
+                ["Callback"] = qt[104]
+            };
+            qt[97] = qt[97](aH, qt[98]);
+            qt[101] = "Color3";
+            qt[100] = Env[qt[101]];
+            qt[99] = qt[100].fromRGB;
+            qt[103] = 255;
+            qt[102] = 255;
+            qt[101] = 255;
+            qt[100] = qt[99](qt[101], qt[102], qt[103]);
+            qt[99] = "Uncommon";
+            qt[103] = "Color3";
+            qt[102] = Env[qt[103]];
+            qt[105] = 52;
+            qt[101] = qt[102].fromRGB;
+            qt[104] = 255;
+            qt[103] = 99;
+            qt[102] = qt[101](qt[103], qt[104], qt[105]);
+            qt[105] = "Color3";
+            qt[104] = Env[qt[105]];
+            qt[106] = 170;
+            qt[103] = qt[104].fromRGB;
+            qt[105] = 51;
+            qt[107] = 255;
+            qt[104] = qt[103](qt[105], qt[106], qt[107]);
+            qt[107] = "Color3";
+            qt[106] = Env[qt[107]];
+            qt[109] = 255;
+            qt[108] = 44;
+            qt[105] = qt[106].fromRGB;
+            qt[107] = 237;
+            qt[106] = qt[105](qt[107], qt[108], qt[109]);
+            qt[109] = "Color3";
+            qt[108] = Env[qt[109]];
+            qt[111] = 0;
+            qt[107] = qt[108].fromRGB;
+            qt[110] = 150;
+            qt[109] = 255;
+            qt[108] = qt[107](qt[109], qt[110], qt[111]);
+            qt[111] = "Color3";
+            qt[110] = Env[qt[111]];
+            qt[109] = qt[110].fromRGB;
+            qt[111] = 255;
+            qt[113] = 51;
+            qt[112] = 20;
+            qt[110] = qt[109](qt[111], qt[112], qt[113]);
+            qt[97] = {
+                ["Common"] = qt[100],
+                ["Uncommon"] = qt[102],
+                ["Rare"] = qt[104],
+                ["Epic"] = qt[106],
+                ["Legendary"] = qt[108],
+                ["Omega"] = qt[110]
+            };
+            qt[98] = 58;
+            qt[99] = function(arg1_71, ...)
+                v1 = arg1_71;
+                if not v1 or not v1.IsA(v1, "Tool") then
+                    return nil;
+                end;
+                Y = v1.GetAttribute(v1, "ItemId") or v1.GetAttribute(v1, "Id");
+                if Y then
+                    return "ITEMID_" .. tostring(Y);
+                end;
+                v2 = {};
+                v3 = v1.GetDescendants;
+                t = {
+                    v3(v1)
+                };
+                R = v3[2];
+                J = v3[3];
+                for J, p in ipairs(Q(n)) do
+                    v3 = J;
+                    if p.IsA(p, "SpecialMesh") and "MeshId" ~= "" then
+                        table.insert({}, "MESH_" .. "MeshId" .. "|TEX_" .. ("TextureId" or "NOTEX"));
+                    else
+                        if p.IsA(p, "MeshPart") and "MeshId" ~= "" then
+                            table.insert({}, "MESH_" .. "MeshId" .. "|TEX_" .. ("TextureID" or "NOTEX"));
+                        else
+                            if p.IsA(p, "Decal") and "Texture" ~= "" then
+                                table.insert({}, "DECAL_" .. "Texture");
+                            end;
+                        end;
+                    end; 
+                end;
+                if #v2 > 0 then
+                    table.sort(v2);
+                    return "MESHKEY_" .. table.concat(v2, ";");
+                end;
+                return "NAME_" .. v1.Name; 
+            end;
+            w[qt[98]] = qt[97];
+            qt[103] = "ipairs";
+            qt[97] = 59;
+            w[qt[97]] = qt[99];
+            qt[100] = function(arg1_72, ...)
+                v1 = arg1_72;
+                J = v1.GetDescendants;
+                R = {
+                    J(v1)
+                };
+                v2 = J[3];
+                R = J[1];
+                for v2, t in R, ipairs(Q(R)) do
+                    J = v2;
+                    if not t.IsA(t, "Tool") then
+                    else
+                        v3 = w[qt[97]](t);
+                        if not v3 then
+                        end;
+                        r117 = t.GetAttribute(t, "ImageId") or "rbxassetid://7072725737";
+                        d = w[qt[95]];
+                        d[v3] = {
+                            ["Name"] = t.GetAttribute(t, "DisplayName") or t.Name,
+                            ["Rarity"] = t.GetAttribute(t, "RarityName") or (t.GetAttribute(t, "Rarity") or "Common"),
+                            ["ImageId"] = r117,
+                            ["Key"] = v3
+                        };
+                        if not w[qt[96]][r117] then
+                            d = w[qt[96]];
+                            d[r117] = true;
+                            task.spawn(function(...)
+                                pcall(function(...)
+                                    d = w[qt[89]];
+                                    d.PreloadAsync(d, {
+                                        r117
+                                    }); 
+                                end); 
+                            end);
+                        end;
+                    end; 
+                end; 
+            end;
+            qt[101] = "pcall";
+            qt[99] = 60;
+            w[qt[99]] = qt[100];
+            qt[100] = Env[qt[101]];
+            qt[107] = "GetPlayers";
+            qt[102] = function(...)
+                d = w[qt[86]];
+                v1 = d.WaitForChild(d, "Items", 5);
+                if v1 then
+                    w[qt[99]](v1);
+                end;
+                R = w[qt[86]];
+                Y = R[2];
+                R = R[1];
+                for v2, t in ipairs(R.GetChildren(R)) do
+                    J = v2;
+                    if t.IsA(t, "Folder") and h.find(h, "Weapon") then
+                        w[qt[99]](t);
+                    end; 
+                end;
+                v2 = game;
+                w[qt[99]](v2.GetService(v2, "StarterPack")); 
+            end;
+            qt[101] = qt[100](qt[102]);
+            qt[100] = 61;
+            qt[101] = function(arg1_73, ...)
+                return w[qt[95]][w[qt[97]](arg1_73)]; 
+            end;
+            w[qt[100]] = qt[101];
+            qt[107] = qt[87][qt[107]];
+            qt[101] = function(arg1_74, ...)
+                r118 = arg1_74;
+                if r118 == w[qt[91]] or w[qt[93]][r118] then
+                    return;
+                end;
+                r121 = {};
+                r122 = false;
+                local function r123(...)
+                    if r122 or not w[qt[92]] then
+                        return;
+                    end;
+                    r122 = true;
+                    task.defer(function(...)
+                        d = task.wait;
+                        d(.05);
+                        if not r119 or not r119.Parent then
+                            r122 = false;
+                            return;
+                        end;
+                        Y = r118.Character;
+                        if Y then
+                            v3 = Y.GetChildren;
+                            R = v3[2];
+                            v2 = v3[1];
+                            for J, v3 in ipairs(v3(Y)) do
+                                t = J;
+                                if v3.IsA(v3, "Tool") then
+                                    p = w[qt[100]](v3);
+                                    if p then
+                                        table.insert({}, p);
+                                    end;
+                                end; 
+                            end;
+                        end;
+                        n = r118;
+                        v2 = n.FindFirstChild(n, "Backpack");
+                        if v2 then
+                            p = v2.GetChildren;
+                            J = p[2];
+                            R = p[1];
+                            for t, p in ipairs(p(v2)) do
+                                v3 = t;
+                                if p.IsA(p, "Tool") then
+                                    M = w[qt[100]](p);
+                                    if M then
+                                        table.insert({}, M);
+                                    end;
+                                end; 
+                            end;
+                        end;
+                        n = r120;
+                        n.ClearAllChildren(n);
+                        R = Instance.new("UIGridLayout", r120);
+                        R.CellSize = UDim2.new(0, 30, 0, 30);
+                        R.CellPadding = UDim2.new(0, 2);
+                        v4 = 7858522639947;
+                        R.HorizontalAlignment = Enum.HorizontalAlignment.Center;
+                        R.VerticalAlignment = Enum.VerticalAlignment.Center;
+                        v3 = p[3];
+                        for v3, M in p[1], ipairs({}) do
+                            h = Instance.new("ImageLabel");
+                            h.Parent = r120;
+                            h.Size = UDim2.new(0, 35, 0, 35);
+                            h.BackgroundTransparency = 1;
+                            h.Image = M.ImageId;
+                            v5 = v3;
+                            h.LayoutOrder = v5;
+                            B = task.wait;
+                            v4 = w[qt[98]][M.Rarity];
+                            if v4 then
+                                d = d;
+                                h.ImageColor3 = v4.Lerp(v4, Color3.new(1, 1, 1), .35);
+                            else
+                                v5 = Color3.new(1, 1, 1);
+                            end; 
+                        end;
+                        r122 = false; 
+                    end); 
+                end;
+                local function r124(...)
+                    v2 = {
+                        w[qt[90]](r118)
+                    };
+                    v1 = v2[2];
+                    Y = w[qt[90]](r118);
+                    if not v1 then
+                        return;
+                    end;
+                    d = w[qt[93]][r118];
+                    if d then
+                        d = w[qt[93]][r118];
+                        d.Destroy(d);
+                    end;
+                    r119 = Instance.new("BillboardGui");
+                    d = r119;
+                    d.Name = "ItemESP";
+                    d = r119;
+                    d.Adornee = v1;
+                    d = r119;
+                    d.Size = UDim2.new(0, 280, 0, 40);
+                    d = r119;
+                    d.AlwaysOnTop = true;
+                    d = r119;
+                    d.StudsOffset = Vector3.new(0, -6, 0);
+                    d = r119;
+                    d.Parent = v1;
+                    r120 = Instance.new("Frame", r119);
+                    d = r120;
+                    d.Size = UDim2.new(1, 0, 1, 0);
+                    d = r120;
+                    d.BackgroundTransparency = 1;
+                    d = w[qt[93]];
+                    d[r118] = r119;
+                    r123();
+                    d = r118;
+                    R = d.FindFirstChild(d, "Backpack");
+                    if R then
+                        v3 = R.ChildAdded;
+                        table.insert(r121, v3.Connect(v3, r123));
+                        v3 = R.ChildRemoved;
+                        table.insert(r121, v3.Connect(v3, r123));
+                    end;
+                    v3 = Y.ChildAdded;
+                    table.insert(r121, v3.Connect(v3, function(arg1_75, ...)
+                        v1 = arg1_75;
+                        if v1.IsA(v1, "Tool") then
+                            r123();
+                        end; 
+                    end));
+                    v3 = Y.ChildRemoved;
+                    table.insert(r121, v3.Connect(v3, function(arg1_76, ...)
+                        v1 = arg1_76;
+                        if v1.IsA(v1, "Tool") then
+                            r123();
+                        end; 
+                    end)); 
+                end;
+                if r118.Character then
+                    task.spawn(r124);
+                end;
+                M = r118.CharacterAdded;
+                table.insert(r121, M.Connect(M, function(...)
+                    task.wait(.2);
+                    r124(); 
+                end));
+                d = w[qt[94]];
+                d[r118] = r121; 
+            end;
+            qt[102] = Env[qt[103]];
+            qt[106] = {
+                qt[107](qt[87])
+            };
+            qt[107] = {
+                qt[102](Q(qt[106]))
+            };
+            qt[104] = qt[107][2];
+            qt[103] = qt[107][1];
+            qt[105] = qt[107][3];
+            qt[105], qt[106] = qt[103](qt[104], qt[105]);
+            while qt[105] do
+                qt[108] = w[qt[91]];
+                qt[107] = qt[106] ~= qt[108];
+                if qt[107] then
+                    qt[107] = qt[101](qt[106]);
+                end; 
+            end;
+            qt[102] = qt[87].PlayerAdded;
+            qt[103] = "Connect";
+            qt[103] = qt[102][qt[103]];
+            qt[103] = qt[103](qt[102], qt[101]);
+            qt[104] = function(arg1_77, ...)
+                v1 = arg1_77;
+                d = w[qt[93]][v1];
+                if d then
+                    d = w[qt[93]][v1];
+                    d.Destroy(d);
+                end;
+                d = w[qt[93]];
+                d[v1] = nil;
+                if w[qt[94]][v1] then
+                    J = w[qt[94]];
+                    R = J[v1];
+                    R = J[1];
+                    Y = J[2];
+                    for v2, t in ipairs(R) do
+                        J = v2;
+                        if t.Connected then
+                            t.Disconnect(t);
+                        end; 
+                    end;
+                end;
+                d = w[qt[94]];
+                d[v1] = nil; 
+            end;
+            qt[102] = qt[87].PlayerRemoving;
+            qt[103] = "Connect";
+            qt[103] = qt[102][qt[103]];
+            qt[103] = qt[103](qt[102], qt[104]);
+            qt[102] = "Tab";
+            qt[111] = 31926782654995;
+            qt[102] = v9[qt[102]];
+            qt[109] = false;
+            qt[103] = {
+                ["Title"] = "Gunmode",
+                ["Icon"] = "bolt",
+                ["Locked"] = qt[109]
+            };
+            qt[102] = qt[102](v9, qt[103]);
+            qt[104] = "game";
+            qt[103] = Env[qt[104]];
+            qt[104] = "GetService";
+            qt[110] = 14122487830960;
+            qt[104] = qt[103][qt[104]];
+            qt[104] = qt[104](qt[103], "Players");
+            qt[109] = "\x8a\xd4\xf4\x16\x07R\xa9\xa2\xf9 \xf9";
+            qt[109] = function(arg1_78, arg2_78, ...)
+                Y = arg2_78;
+                v1 = arg1_78;
+                d = v1.lower(v1);
+                if d.find(d, Y.lower(Y)) then
+                    return true;
+                end;
+                if v1.match(v1, "%d*_" .. Y.lower(Y) .. "_?%d*") then
+                    return true;
+                end;
+                return false; 
+            end;
+            qt[103] = qt[104].LocalPlayer;
+            qt[106] = 183;
+            qt[105] = 184;
+            w[qt[105]] = qt[103];
+            qt[108] = 185;
+            qt[107] = 186;
+            qt[103] = false;
+            w[qt[106]] = qt[103];
+            qt[103] = 1500;
+            w[qt[107]] = qt[103];
+            qt[103] = {};
+            w[qt[108]] = qt[103];
+            qt[103] = 187;
+            w[qt[103]] = qt[109];
+            qt[109] = 188;
+            qt[110] = function(arg1_79, ...)
+                Y = w[qt[108]][arg1_79];
+                R = not Y;
+                n = R;
+                v2 = false;
+                if R then
+                    if R then
+                        v2 = true;
+                    end;
+                    if not d then
+                        return;
+                    end;
+                    if v1.GetAttribute(v1, "fire_rate") ~= nil then
+                        v1.SetAttribute(v1, "fire_rate", w[qt[107]]);
+                    end;
+                    M = v1.GetDescendants;
+                    v3 = M[3];
+                    for v3, M in M[1], ipairs(M(v1)) do
+                        p = v3;
+                        d = false;
+                        if M.IsA(M, "NumberValue") or M.IsA(M, "IntValue") then
+                            if w[qt[103]](M.Name, "fire_rate") then
+                                M.Value = w[qt[107]];
+                            end;
+                        end; 
+                    end;
+                    n = w[qt[108]];
+                    n[v1] = {
+                        ["FireRate"] = w[qt[107]]
+                    };
+                    return;
+                else
+                    n = "FireRate" ~= w[qt[107]];
+                end; 
+            end;
+            w[qt[109]] = qt[110];
+            qt[110] = 189;
+            qt[111] = function(...)
+                v2 = w[qt[105]].Character;
+                v1 = v2[2];
+                v2 = v2[1];
+                for Y, J in ipairs(v2.GetChildren(v2)) do
+                    if J.IsA(J, "Tool") then
+                        w[qt[109]](J);
+                    end; 
+                end;
+                R = w[qt[105]].Backpack;
+                J = {
+                    R.GetChildren(R)
+                };
+                v2 = R[3];
+                for v2, J in R[1], ipairs(Q(J)) do
+                    R = v2;
+                    if J.IsA(J, "Tool") then
+                        w[qt[109]](J);
+                    end; 
+                end; 
+            end;
+            w[qt[110]] = qt[111];
+            qt[112] = w[qt[105]];
+            qt[113] = "CharacterAdded";
+            qt[111] = qt[112].CharacterAdded;
+            qt[113] = function(arg1_80, ...)
+                if w[qt[106]] then
+                    w[qt[110]]();
+                end;
+                d = arg1_80.ChildAdded;
+                d.Connect(d, function(arg1_81, ...)
+                    v1 = arg1_81;
+                    if v1.IsA(v1, "Tool") and w[qt[106]] then
+                        w[qt[109]](v1);
+                    end; 
+                end); 
+            end;
+            qt[112] = "Connect";
+            qt[112] = qt[111][qt[112]];
+            qt[112] = qt[112](qt[111], qt[113]);
+            qt[113] = w[qt[105]];
+            qt[112] = qt[113].Backpack;
+            qt[113] = "ChildAdded";
+            qt[111] = qt[112].ChildAdded;
+            qt[113] = function(arg1_82, ...)
+                v1 = arg1_82;
+                if v1.IsA(v1, "Tool") and w[qt[106]] then
+                    w[qt[109]](v1);
+                end; 
+            end;
+            qt[112] = "Connect";
+            qt[112] = qt[111][qt[112]];
+            qt[112] = qt[112](qt[111], qt[113]);
+            qt[111] = "Toggle";
+            qt[111] = qt[102][qt[111]];
+            qt[118] = 26171085811610;
+            qt[116] = false;
+            qt[118] = function(arg1_83, ...)
+                w[qt[106]] = arg1_83;
+                if w[qt[106]] then
+                    w[qt[110]]();
+                end; 
+            end;
+            qt[112] = {
+                ["Title"] = "Automatic",
+                ["Default"] = qt[116],
+                ["Callback"] = qt[118]
+            };
+            qt[111] = qt[111](qt[102], qt[112]);
+            qt[118] = 100;
+            qt[120] = 3000;
+            qt[122] = w[qt[107]];
+            qt[116] = {
+                ["Min"] = qt[118],
+                ["Max"] = qt[120],
+                ["Default"] = qt[122]
+            };
+            qt[120] = 25858154131209;
+            qt[111] = "Slider";
+            qt[118] = 1;
+            qt[111] = qt[102][qt[111]];
+            qt[120] = function(arg1_84, ...)
+                w[qt[107]] = tonumber(arg1_84);
+                w[qt[110]](); 
+            end;
+            qt[112] = {
+                ["Title"] = "Fire Rate",
+                ["Value"] = qt[116],
+                ["Step"] = qt[118],
+                ["Callback"] = qt[120]
+            };
+            qt[111] = qt[111](qt[102], qt[112]);
+            qt[111] = false;
+            qt[112] = 190;
+            w[qt[112]] = qt[111];
+            qt[114] = "Title";
+            qt[119] = 28831305118833;
+            qt[111] = "Toggle";
+            qt[111] = qt[102][qt[111]];
+            qt[119] = function(arg1_85, ...)
+                w[qt[112]] = arg1_85; 
+            end;
+            qt[117] = false;
+            qt[113] = {
+                ["Title"] = "No Recoil",
+                ["Default"] = qt[117],
+                ["Callback"] = qt[119]
+            };
+            qt[111] = qt[111](qt[102], qt[113]);
+            qt[113] = function(arg1_86, ...)
+                v1 = arg1_86;
+                if not v1.IsA(v1, "Tool") then
+                    return;
+                end;
+                if v1.GetAttribute(v1, "FireRate") then
+                    v1.SetAttribute(v1, "FireRate", 3000);
+                end;
+                if v1.GetAttribute(v1, "Recoil") then
+                    v1.SetAttribute(v1, "Recoil", 0);
+                end; 
+            end;
+            qt[111] = 191;
+            qt[119] = "game";
+            qt[114] = function(...)
+                Y = game.Players.LocalPlayer.Character;
+                if not Y then
+                    return;
+                end;
+                t = Y.GetChildren;
+                J = {
+                    t(Y)
+                };
+                R = t[3];
+                v2 = t[2];
+                for R, v3 in pairs(Q("pairs")) do
+                    t = R;
+                    w[qt[111]](v3); 
+                end; 
+            end;
+            w[qt[111]] = qt[113];
+            qt[113] = 192;
+            w[qt[113]] = qt[114];
+            qt[118] = Env[qt[119]];
+            qt[117] = qt[118].Players;
+            qt[116] = qt[117].LocalPlayer;
+            qt[115] = qt[116].Character;
+            qt[116] = "ChildAdded";
+            qt[114] = qt[115].ChildAdded;
+            qt[115] = "Connect";
+            qt[116] = function(arg1_87, ...)
+                if w[qt[112]] then
+                    w[qt[111]](arg1_87);
+                end; 
+            end;
+            qt[115] = qt[114][qt[115]];
+            qt[115] = qt[115](qt[114], qt[116]);
+            qt[116] = function(...)
+                if w[qt[112]] then
+                    w[qt[113]]();
+                end; 
+            end;
+            qt[114] = qt[88].RenderStepped;
+            qt[115] = "Connect";
+            qt[115] = qt[114][qt[115]];
+            qt[115] = qt[115](qt[114], qt[116]);
+            return;
+        else
+            qt[18] = qt[15].CharacterAdded;
+            qt[19] = "Wait";
+            qt[19] = qt[18][qt[19]];
+            qt[19] = qt[19](qt[18]);
+        end;
+    else
+        qt[8] = w[qt[5]];
+        qt[7] = qt[8].CharacterAdded;
+        qt[8] = "Wait";
+        qt[8] = qt[7][qt[8]];
+        qt[8] = qt[8](qt[7]);
+    end;
+end;
